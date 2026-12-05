@@ -1,5 +1,5 @@
 models/
 pool/
-runs/
+# runs/
 __pycache__/
 submission.zip

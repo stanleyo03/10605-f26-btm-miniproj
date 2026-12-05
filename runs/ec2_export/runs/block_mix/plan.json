@@ -1,0 +1,317 @@
+[
+  {
+    "schema_version": 1,
+    "name": "A_00",
+    "test": "A",
+    "trial": 0,
+    "search_seed": 0,
+    "sources": [
+      "history",
+      "history",
+      "math",
+      "medicine",
+      "history",
+      "history",
+      "medicine",
+      "history",
+      "medicine",
+      "code",
+      "code",
+      "medicine"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "B_00",
+    "test": "B",
+    "trial": 0,
+    "search_seed": 0,
+    "sources": [
+      "history",
+      "history",
+      "math",
+      "medicine",
+      "history",
+      "history",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "C_00",
+    "test": "C",
+    "trial": 0,
+    "search_seed": 0,
+    "sources": [
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "medicine",
+      "history",
+      "medicine",
+      "code",
+      "code",
+      "medicine"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "A_01",
+    "test": "A",
+    "trial": 1,
+    "search_seed": 0,
+    "sources": [
+      "code",
+      "math",
+      "medicine",
+      "code",
+      "medicine",
+      "math",
+      "math",
+      "medicine",
+      "history",
+      "math",
+      "medicine",
+      "history"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "B_01",
+    "test": "B",
+    "trial": 1,
+    "search_seed": 0,
+    "sources": [
+      "code",
+      "math",
+      "medicine",
+      "code",
+      "medicine",
+      "math",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "C_01",
+    "test": "C",
+    "trial": 1,
+    "search_seed": 0,
+    "sources": [
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "math",
+      "medicine",
+      "history",
+      "math",
+      "medicine",
+      "history"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "A_02",
+    "test": "A",
+    "trial": 2,
+    "search_seed": 0,
+    "sources": [
+      "medicine",
+      "code",
+      "history",
+      "history",
+      "medicine",
+      "math",
+      "math",
+      "math",
+      "history",
+      "math",
+      "history",
+      "medicine"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "B_02",
+    "test": "B",
+    "trial": 2,
+    "search_seed": 0,
+    "sources": [
+      "medicine",
+      "code",
+      "history",
+      "history",
+      "medicine",
+      "math",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "C_02",
+    "test": "C",
+    "trial": 2,
+    "search_seed": 0,
+    "sources": [
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "math",
+      "math",
+      "history",
+      "math",
+      "history",
+      "medicine"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "A_03",
+    "test": "A",
+    "trial": 3,
+    "search_seed": 0,
+    "sources": [
+      "code",
+      "medicine",
+      "math",
+      "code",
+      "code",
+      "code",
+      "code",
+      "history",
+      "math",
+      "math",
+      "medicine",
+      "history"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "B_03",
+    "test": "B",
+    "trial": 3,
+    "search_seed": 0,
+    "sources": [
+      "code",
+      "medicine",
+      "math",
+      "code",
+      "code",
+      "code",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "C_03",
+    "test": "C",
+    "trial": 3,
+    "search_seed": 0,
+    "sources": [
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "code",
+      "history",
+      "math",
+      "math",
+      "medicine",
+      "history"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "A_04",
+    "test": "A",
+    "trial": 4,
+    "search_seed": 0,
+    "sources": [
+      "math",
+      "medicine",
+      "medicine",
+      "math",
+      "medicine",
+      "code",
+      "medicine",
+      "history",
+      "math",
+      "history",
+      "medicine",
+      "code"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "B_04",
+    "test": "B",
+    "trial": 4,
+    "search_seed": 0,
+    "sources": [
+      "math",
+      "medicine",
+      "medicine",
+      "math",
+      "medicine",
+      "code",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "name": "C_04",
+    "test": "C",
+    "trial": 4,
+    "search_seed": 0,
+    "sources": [
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "medicine",
+      "history",
+      "math",
+      "history",
+      "medicine",
+      "code"
+    ]
+  }
+]

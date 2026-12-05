@@ -1,0 +1,13 @@
+{
+  "stage_seconds": {
+    "routers": 52.08156617599889,
+    "joint": 436.8456822139997
+  },
+  "training_seconds": 488.92724838999857,
+  "training_gpu_hours": 0.1358131245527774,
+  "recipe_seconds": 494.91403455000545,
+  "parameters": 210248472,
+  "tokens": 19660800,
+  "gpu": "NVIDIA A10G",
+  "torch_version": "2.10.0+cu130"
+}

@@ -1,0 +1,74 @@
+{
+  "A": {
+    "mean": 3.9646135671064258,
+    "recipe": {
+      "schema_version": 1,
+      "name": "A_02",
+      "test": "A",
+      "trial": 2,
+      "search_seed": 0,
+      "sources": [
+        "medicine",
+        "code",
+        "history",
+        "history",
+        "medicine",
+        "math",
+        "math",
+        "math",
+        "history",
+        "math",
+        "history",
+        "medicine"
+      ]
+    }
+  },
+  "B": {
+    "mean": 3.4267509351484478,
+    "recipe": {
+      "schema_version": 1,
+      "name": "B_02",
+      "test": "B",
+      "trial": 2,
+      "search_seed": 0,
+      "sources": [
+        "medicine",
+        "code",
+        "history",
+        "history",
+        "medicine",
+        "math",
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist"
+      ]
+    }
+  },
+  "C": {
+    "mean": 3.5624435381032526,
+    "recipe": {
+      "schema_version": 1,
+      "name": "C_02",
+      "test": "C",
+      "trial": 2,
+      "search_seed": 0,
+      "sources": [
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist",
+        "generalist",
+        "math",
+        "math",
+        "history",
+        "math",
+        "history",
+        "medicine"
+      ]
+    }
+  }
+}

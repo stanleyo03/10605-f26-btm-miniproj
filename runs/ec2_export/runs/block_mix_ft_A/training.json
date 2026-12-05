@@ -1,0 +1,13 @@
+{
+  "recipe": "runs/block_mix/winners/A.json",
+  "out": "runs/block_mix_ft_A",
+  "models": "/home/ubuntu/projects/10605-f26-btm-miniproj/models",
+  "steps": 200,
+  "batch_size": 32,
+  "micro_batch": 4,
+  "lr": 0.0003,
+  "warmup": 20,
+  "weight_decay": 0.3816,
+  "log_every": 10,
+  "seed": 0
+}

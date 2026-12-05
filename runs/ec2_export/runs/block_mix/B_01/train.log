@@ -1,0 +1,3 @@
+block assembly; no training
+recipe: {"schema_version": 1, "name": "B_01", "test": "B", "trial": 1, "search_seed": 0, "sources": ["code", "math", "medicine", "code", "medicine", "math", "generalist", "generalist", "generalist", "generalist", "generalist", "generalist"]}
+build_seconds: 1.105

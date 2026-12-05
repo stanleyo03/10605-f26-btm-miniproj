@@ -1,0 +1,29 @@
+{
+  "out": "runs/moe_joint",
+  "models": "/home/ubuntu/projects/10605-f26-btm-miniproj/models",
+  "layers": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "router_steps": 100,
+  "joint_steps": 200,
+  "router_lr": 0.001,
+  "lr": 0.0003,
+  "router_weight": 0.1,
+  "batch_size": 32,
+  "micro_batch": 2,
+  "warmup": 20,
+  "weight_decay": 0.3816,
+  "seed": 0,
+  "log_every": 10,
+  "domains": [
+    "math",
+    "code",
+    "medicine",
+    "history"
+  ]
+}

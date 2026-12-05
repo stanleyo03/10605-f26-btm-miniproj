@@ -1,0 +1,16 @@
+{
+  "data": "dev",
+  "losses": {
+    "math": 3.682481337338686,
+    "code": 4.227112529799342,
+    "medicine": 3.336212430149317,
+    "history": 4.065988646820188
+  },
+  "mean": 3.827948736026883,
+  "parameters": 125226240,
+  "active_parameters": 123532032,
+  "causal": true,
+  "valid": true,
+  "fingerprint": "44ea5405c07589112a0f3335279b1941351c2e9b551eca4020a68309976a3b1a",
+  "evaluation_seconds": 43.47097520200077
+}

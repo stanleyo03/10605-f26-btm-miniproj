@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "A_01",
+  "test": "A",
+  "trial": 1,
+  "search_seed": 0,
+  "sources": [
+    "code",
+    "math",
+    "medicine",
+    "code",
+    "medicine",
+    "math",
+    "math",
+    "medicine",
+    "history",
+    "math",
+    "medicine",
+    "history"
+  ]
+}

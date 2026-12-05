@@ -1,0 +1,7 @@
+submission  2026-12-05 07:17 UTC | runs/block_mix_ft_B | NVIDIA A10G | torch 2.10.0+cu130
+parameters  125,226,240 (limit 300,000,000)
+active      about 123.5M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 3.1301 | code 3.1916 | medicine 2.8755 | history 3.5985 | mean 3.1989
+valid
+RESULT {"data": "dev", "losses": {"math": 3.1300592198967934, "code": 3.1916111800819635, "medicine": 2.875504042953253, "history": 3.5984658878296614}, "mean": 3.1989100826904178, "parameters": 125226240, "active_parameters": 123532032, "causal": true, "valid": true}

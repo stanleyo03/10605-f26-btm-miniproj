@@ -1,0 +1,7 @@
+submission  2026-12-05 18:14 UTC | runs/moe_joint/router_only | NVIDIA A10G | torch 2.10.0+cu130
+parameters  210,248,472 (limit 300,000,000)
+active      about 123.6M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 3.7359 | code 3.8941 | medicine 3.0675 | history 4.1613 | mean 3.7147
+valid
+RESULT {"data": "dev", "losses": {"math": 3.7358659990131855, "code": 3.894144236110151, "medicine": 3.0675087720155716, "history": 4.161260916851461}, "mean": 3.714694980997592, "parameters": 210248472, "active_parameters": 123550464, "causal": true, "valid": true}

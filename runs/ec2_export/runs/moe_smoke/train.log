@@ -1,0 +1,6 @@
+{"out": "runs/moe_smoke", "models": "/home/ubuntu/projects/10605-f26-btm-miniproj/models", "layers": [6, 7, 8, 9, 10, 11], "router_steps": 2, "joint_steps": 2, "router_lr": 0.001, "lr": 0.0003, "router_weight": 0.1, "batch_size": 2, "micro_batch": 1, "warmup": 20, "weight_decay": 0.3816, "seed": 0, "log_every": 10, "domains": ["math", "code", "medicine", "history"]}
+stage=routers; steps=2; trainable=18456
+routers 2/2: loss=1.6343, router=1.6343
+stage=joint; steps=2; trainable=210248472
+joint 2/2: loss=4.1514, router=1.6309
+{"stage_seconds": {"routers": 0.4469397949942504, "joint": 0.44981526299670804}, "training_seconds": 0.8967550579909584, "training_gpu_hours": 0.0002490986272197107, "recipe_seconds": 6.877213915999164, "parameters": 210248472, "tokens": 16384, "gpu": "NVIDIA A10G", "torch_version": "2.10.0+cu130"}

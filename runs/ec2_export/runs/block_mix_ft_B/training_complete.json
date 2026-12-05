@@ -1,0 +1,8 @@
+{
+  "training_seconds": 355.86793204199967,
+  "recipe_seconds": 360.77270008600044,
+  "training_gpu_hours": 0.0988522033449999,
+  "tokens": 13107200,
+  "gpu": "NVIDIA A10G",
+  "torch_version": "2.10.0+cu130"
+}

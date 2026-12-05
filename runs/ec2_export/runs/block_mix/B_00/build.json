@@ -1,0 +1,24 @@
+{
+  "recipe": {
+    "schema_version": 1,
+    "name": "B_00",
+    "test": "B",
+    "trial": 0,
+    "search_seed": 0,
+    "sources": [
+      "history",
+      "history",
+      "math",
+      "medicine",
+      "history",
+      "history",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist",
+      "generalist"
+    ]
+  },
+  "build_seconds": 1.0904720099997576
+}

@@ -1,0 +1,12 @@
+{"out": "runs/moe_joint", "models": "/home/ubuntu/projects/10605-f26-btm-miniproj/models", "layers": [6, 7, 8, 9, 10, 11], "router_steps": 100, "joint_steps": 200, "router_lr": 0.001, "lr": 0.0003, "router_weight": 0.1, "batch_size": 32, "micro_batch": 2, "warmup": 20, "weight_decay": 0.3816, "seed": 0, "log_every": 10, "domains": ["math", "code", "medicine", "history"]}
+stage=routers; steps=100; trainable=18456
+routers 10/100: loss=1.4966, router=1.4966
+routers 20/100: loss=1.2675, router=1.2675
+routers 30/100: loss=1.0812, router=1.0812
+routers 40/100: loss=0.9020, router=0.9020
+routers 50/100: loss=0.8084, router=0.8084
+routers 60/100: loss=0.8196, router=0.8196
+routers 70/100: loss=0.7957, router=0.7957
+routers 80/100: loss=0.7948, router=0.7948
+routers 90/100: loss=0.6988, router=0.6988
+routers 100/100: loss=0.7028, router=0.7028

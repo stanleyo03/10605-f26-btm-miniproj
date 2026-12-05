@@ -1,0 +1,7 @@
+submission  2026-12-05 06:44 UTC | /home/ubuntu/projects/10605-f26-btm-miniproj/runs/block_mix/C_02 | NVIDIA A10G | torch 2.10.0+cu130
+parameters  125,226,240 (limit 300,000,000)
+active      about 123.5M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 3.4398 | code 3.5754 | medicine 3.3268 | history 3.9077 | mean 3.5624
+valid
+RESULT {"data": "dev", "losses": {"math": 3.439813818782568, "code": 3.5754344407469034, "medicine": 3.326804803684354, "history": 3.9077210891991854}, "mean": 3.5624435381032526, "parameters": 125226240, "active_parameters": 123532032, "causal": true, "valid": true}
