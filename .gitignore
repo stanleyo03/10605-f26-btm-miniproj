@@ -3,3 +3,7 @@ pool/
 runs/
 __pycache__/
 submission.zip
+
+# experiment infrastructure
+infra/.state/
+.DS_Store

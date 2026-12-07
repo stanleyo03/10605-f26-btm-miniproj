@@ -1,0 +1,30 @@
+[      0s] settings: {'name': 'B3-init-seed', 'also_record': [], 'init': 'seed', 'alpha': 0.5, 'tau': 1.0, 'tokens': 30000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      2s] student: seed
+[      6s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[      8s] 458 steps x 65,536 tokens = 30.0M tokens; decay from step 366
+[     72s] step 20/458 | loss 2.0442 | ce 3.4304 | kl 0.6579 | lr 3.00e-04 | 20.5k tok/s
+[    110s] step 40/458 | loss 2.0090 | ce 3.4054 | kl 0.6126 | lr 3.00e-04 | 25.7k tok/s
+[    148s] step 60/458 | loss 1.9715 | ce 3.3558 | kl 0.5871 | lr 3.00e-04 | 28.1k tok/s
+[    186s] step 80/458 | loss 1.9667 | ce 3.3645 | kl 0.5690 | lr 3.00e-04 | 29.5k tok/s
+[    224s] step 100/458 | loss 1.9550 | ce 3.3594 | kl 0.5507 | lr 3.00e-04 | 30.4k tok/s
+[    262s] step 120/458 | loss 1.9350 | ce 3.3227 | kl 0.5472 | lr 3.00e-04 | 31.0k tok/s
+[    300s] step 140/458 | loss 1.9197 | ce 3.3059 | kl 0.5335 | lr 3.00e-04 | 31.5k tok/s
+[    337s] step 160/458 | loss 1.9255 | ce 3.3186 | kl 0.5324 | lr 3.00e-04 | 31.8k tok/s
+[    375s] step 180/458 | loss 1.9193 | ce 3.3152 | kl 0.5234 | lr 3.00e-04 | 32.1k tok/s
+[    413s] step 200/458 | loss 1.9013 | ce 3.2902 | kl 0.5123 | lr 3.00e-04 | 32.3k tok/s
+[    451s] step 220/458 | loss 1.8999 | ce 3.2757 | kl 0.5241 | lr 3.00e-04 | 32.5k tok/s
+[    489s] step 240/458 | loss 1.8929 | ce 3.2804 | kl 0.5053 | lr 3.00e-04 | 32.7k tok/s
+[    527s] step 260/458 | loss 1.8963 | ce 3.2884 | kl 0.5043 | lr 3.00e-04 | 32.8k tok/s
+[    565s] step 280/458 | loss 1.8760 | ce 3.2632 | kl 0.4888 | lr 3.00e-04 | 32.9k tok/s
+[    603s] step 300/458 | loss 1.8931 | ce 3.2905 | kl 0.4956 | lr 3.00e-04 | 33.0k tok/s
+[    641s] step 320/458 | loss 1.8794 | ce 3.2743 | kl 0.4846 | lr 3.00e-04 | 33.1k tok/s
+[    679s] step 340/458 | loss 1.8816 | ce 3.2668 | kl 0.4964 | lr 3.00e-04 | 33.2k tok/s
+[    717s] step 360/458 | loss 1.8708 | ce 3.2596 | kl 0.4819 | lr 3.00e-04 | 33.3k tok/s
+[    755s] step 380/458 | loss 1.8520 | ce 3.2258 | kl 0.4782 | lr 2.58e-04 | 33.4k tok/s
+[    793s] step 400/458 | loss 1.8725 | ce 3.2782 | kl 0.4668 | lr 1.92e-04 | 33.4k tok/s
+[    831s] step 420/458 | loss 1.8394 | ce 3.2264 | kl 0.4524 | lr 1.27e-04 | 33.5k tok/s
+[    868s] step 440/458 | loss 1.8346 | ce 3.2198 | kl 0.4494 | lr 6.20e-05 | 33.5k tok/s
+[    903s] step 458/458 | loss 1.8333 | ce 3.2226 | kl 0.4439 | lr 3.26e-06 | 33.6k tok/s
+[    903s] training done: 30.0M tokens, 15.0 min from start (33.6k tok/s in the loop, compilation included)
+[    940s] B3-init-seed                 math 3.1506 | code 3.1830 | medicine 2.9341 | history 3.6146 | mean 3.2206  [37s]
+[    941s] saved /home/ubuntu/btm/runs/B3-init-seed/model.bin and model_def.py

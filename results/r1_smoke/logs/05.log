@@ -1,0 +1,8 @@
+submission  2026-12-04 17:27 UTC | runs/smoke-kl | NVIDIA A10G | torch 2.10.0+cu128
+parameters  125,226,240 (limit 300,000,000)
+active      about 123.5M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 3.1481 | code 3.2239 | medicine 3.0355 | history 3.6692 | mean 3.2692
+valid
+RESULT {"data": "dev", "losses": {"math": 3.148102467879653, "code": 3.2238906882703304, "medicine": 3.0355287715792656, "history": 3.6691595651209354}, "mean": 3.269170373212546, "parameters": 125226240, "active_parameters": 123532032, "causal": true, "valid": true}
+wrote runs/smoke-kl/submission.log

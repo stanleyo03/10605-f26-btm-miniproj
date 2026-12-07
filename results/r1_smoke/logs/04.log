@@ -1,0 +1,14 @@
+[      0s] settings: {'name': 'smoke-kl', 'also_record': [], 'init': 'merge:results/r1_smoke/best_merge.json', 'alpha': 0.5, 'tau': 2.0, 'tokens': 2000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 5, 'eval_every': 0, 'max_windows': 4, 'no_compile': False, 'no_save': False, 'out': None}
+[      3s] student: merge {'method': 'average', 'members': ['expert_math', 'expert_code', 'expert_medicine', 'expert_history', 'generalist']}
+[      8s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[     10s] 31 steps x 65,536 tokens = 2.0M tokens; decay from step 25
+[     46s] step 5/31 | loss 2.1094 | ce 3.3374 | kl 0.8814 | lr 7.50e-05 | 9.1k tok/s
+[     55s] step 10/31 | loss 2.0828 | ce 3.3569 | kl 0.8086 | lr 1.50e-04 | 14.4k tok/s
+[     65s] step 15/31 | loss 2.0404 | ce 3.3201 | kl 0.7607 | lr 2.25e-04 | 17.8k tok/s
+[     74s] step 20/31 | loss 2.0197 | ce 3.3273 | kl 0.7121 | lr 3.00e-04 | 20.3k tok/s
+[     84s] step 25/31 | loss 1.9886 | ce 3.2709 | kl 0.7062 | lr 3.00e-04 | 22.1k tok/s
+[     93s] step 30/31 | loss 1.9676 | ce 3.2757 | kl 0.6595 | lr 1.00e-04 | 23.5k tok/s
+[     95s] step 31/31 | loss 2.0221 | ce 3.3798 | kl 0.6644 | lr 5.00e-05 | 23.8k tok/s
+[     95s] training done: 2.0M tokens, 1.6 min from start (23.8k tok/s in the loop, compilation included)
+[     95s] smoke-kl                     math 3.1343 | code 3.1271 | medicine 3.0464 | history 3.7785 | mean 3.2716 (subset)  [0s]
+[     96s] saved /home/ubuntu/btm/runs/smoke-kl/model.bin and model_def.py

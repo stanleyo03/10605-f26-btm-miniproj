@@ -1,0 +1,8 @@
+submission  2026-12-05 04:23 UTC | runs/R4-b-prefix | NVIDIA A10G | torch 2.10.0+cu128
+parameters  266,994,472 (limit 300,000,000)
+active      about 123.6M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 2.8136 | code 2.8495 | medicine 2.7017 | history 3.2958 | mean 2.9152
+valid
+RESULT {"data": "dev", "losses": {"math": 2.8136355970054865, "code": 2.849506115540862, "medicine": 2.701698925346136, "history": 3.2958305329084396}, "mean": 2.915167792700231, "parameters": 266994472, "active_parameters": 123562752, "causal": true, "valid": true}
+wrote runs/R4-b-prefix/submission.log

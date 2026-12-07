@@ -1,0 +1,7 @@
+# Smoke test of the round-1 code (~10 min): merge sweep, CE and distillation training with a merge init,
+# saving, and create_submission on the saved weights. Results are named smoke-* (ignore them).
+cat models/*.bin pool/*.bin > /dev/null
+python3 experiments/merge_sweep.py --quick
+python3 experiments/train.py --name smoke-ce --init generalist --tokens 2e6 --max-windows 4 --no-save --eval-every 10 --log-every 5
+python3 experiments/train.py --name smoke-kl --init merge:results/r1_smoke/best_merge.json --alpha 0.5 --tau 2 --tokens 2e6 --max-windows 4 --log-every 5
+python3 code/create_submission.py runs/smoke-kl

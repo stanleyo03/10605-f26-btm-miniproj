@@ -1,0 +1,6 @@
+1	0	273	cat models/*.bin pool/*.bin > /dev/null
+2	0	327	python3 experiments/train.py --name smoke-moe --student moe --init generalist --alpha 1.0 --tokens 1e6 --router-warmup 8 --max-windows 4 --log-every 4
+3	0	58	python3 code/create_submission.py runs/smoke-moe
+4	0	1211	python3 experiments/train.py --name C1-moe-kl --also-record B5-moe --student moe --init generalist --alpha 1.0 --tau 1 --lr 1e-4 --tokens 30e6
+5	0	56	python3 code/create_submission.py runs/C1-moe-kl
+6	0	965	python3 experiments/train.py --name C1-moe-ce --student moe --init generalist --alpha 0 --lr 1e-4 --tokens 30e6

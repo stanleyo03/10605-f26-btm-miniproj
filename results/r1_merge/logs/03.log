@@ -1,0 +1,29 @@
+[      0s] settings: {'name': 'A4-merge-ce-30M', 'also_record': [], 'init': 'merge:results/r1_merge/best_merge.json', 'alpha': 0.0, 'tau': 1.0, 'tokens': 30000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      5s] student: merge {'method': 'linear', 'coeffs': {'generalist': 0.9, 'expert_math': 0.025, 'expert_code': 0.025, 'expert_medicine': 0.025, 'expert_history': 0.025}}
+[     26s] 458 steps x 65,536 tokens = 30.0M tokens; decay from step 366
+[    142s] step 20/458 | loss 3.1847 | ce 3.1847 | kl 0.0000 | lr 3.00e-04 | 11.3k tok/s
+[    169s] step 40/458 | loss 3.2537 | ce 3.2537 | kl 0.0000 | lr 3.00e-04 | 18.4k tok/s
+[    196s] step 60/458 | loss 3.2410 | ce 3.2410 | kl 0.0000 | lr 3.00e-04 | 23.2k tok/s
+[    222s] step 80/458 | loss 3.2698 | ce 3.2698 | kl 0.0000 | lr 3.00e-04 | 26.7k tok/s
+[    249s] step 100/458 | loss 3.2742 | ce 3.2742 | kl 0.0000 | lr 3.00e-04 | 29.3k tok/s
+[    276s] step 120/458 | loss 3.2480 | ce 3.2480 | kl 0.0000 | lr 3.00e-04 | 31.4k tok/s
+[    303s] step 140/458 | loss 3.2374 | ce 3.2374 | kl 0.0000 | lr 3.00e-04 | 33.1k tok/s
+[    330s] step 160/458 | loss 3.2605 | ce 3.2605 | kl 0.0000 | lr 3.00e-04 | 34.5k tok/s
+[    357s] step 180/458 | loss 3.2583 | ce 3.2583 | kl 0.0000 | lr 3.00e-04 | 35.6k tok/s
+[    384s] step 200/458 | loss 3.2392 | ce 3.2392 | kl 0.0000 | lr 3.00e-04 | 36.6k tok/s
+[    411s] step 220/458 | loss 3.2292 | ce 3.2292 | kl 0.0000 | lr 3.00e-04 | 37.4k tok/s
+[    438s] step 240/458 | loss 3.2368 | ce 3.2368 | kl 0.0000 | lr 3.00e-04 | 38.2k tok/s
+[    465s] step 260/458 | loss 3.2499 | ce 3.2499 | kl 0.0000 | lr 3.00e-04 | 38.8k tok/s
+[    492s] step 280/458 | loss 3.2282 | ce 3.2282 | kl 0.0000 | lr 3.00e-04 | 39.4k tok/s
+[    519s] step 300/458 | loss 3.2566 | ce 3.2566 | kl 0.0000 | lr 3.00e-04 | 39.9k tok/s
+[    546s] step 320/458 | loss 3.2457 | ce 3.2457 | kl 0.0000 | lr 3.00e-04 | 40.4k tok/s
+[    572s] step 340/458 | loss 3.2431 | ce 3.2431 | kl 0.0000 | lr 3.00e-04 | 40.8k tok/s
+[    599s] step 360/458 | loss 3.2331 | ce 3.2331 | kl 0.0000 | lr 3.00e-04 | 41.1k tok/s
+[    626s] step 380/458 | loss 3.2004 | ce 3.2004 | kl 0.0000 | lr 2.58e-04 | 41.5k tok/s
+[    653s] step 400/458 | loss 3.2520 | ce 3.2520 | kl 0.0000 | lr 1.92e-04 | 41.8k tok/s
+[    680s] step 420/458 | loss 3.1905 | ce 3.1905 | kl 0.0000 | lr 1.27e-04 | 42.1k tok/s
+[    707s] step 440/458 | loss 3.1748 | ce 3.1748 | kl 0.0000 | lr 6.20e-05 | 42.3k tok/s
+[    731s] step 458/458 | loss 3.1716 | ce 3.1716 | kl 0.0000 | lr 3.26e-06 | 42.5k tok/s
+[    731s] training done: 30.0M tokens, 12.2 min from start (42.5k tok/s in the loop, compilation included)
+[    769s] A4-merge-ce-30M              math 3.1048 | code 3.1384 | medicine 2.8829 | history 3.5728 | mean 3.1747  [37s]
+[    769s] saved /home/ubuntu/btm/runs/A4-merge-ce-30M/model.bin and model_def.py

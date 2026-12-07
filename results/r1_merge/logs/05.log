@@ -1,0 +1,30 @@
+[      0s] settings: {'name': 'B3-init-merge', 'also_record': [], 'init': 'merge:results/r1_merge/best_merge.json', 'alpha': 0.5, 'tau': 1.0, 'tokens': 30000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      3s] student: merge {'method': 'linear', 'coeffs': {'generalist': 0.9, 'expert_math': 0.025, 'expert_code': 0.025, 'expert_medicine': 0.025, 'expert_history': 0.025}}
+[      8s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[      9s] 458 steps x 65,536 tokens = 30.0M tokens; decay from step 366
+[     74s] step 20/458 | loss 1.8097 | ce 3.1747 | kl 0.4448 | lr 3.00e-04 | 20.4k tok/s
+[    111s] step 40/458 | loss 1.8447 | ce 3.2221 | kl 0.4672 | lr 3.00e-04 | 25.7k tok/s
+[    149s] step 60/458 | loss 1.8287 | ce 3.1955 | kl 0.4618 | lr 3.00e-04 | 28.1k tok/s
+[    187s] step 80/458 | loss 1.8383 | ce 3.2201 | kl 0.4566 | lr 3.00e-04 | 29.5k tok/s
+[    225s] step 100/458 | loss 1.8333 | ce 3.2208 | kl 0.4458 | lr 3.00e-04 | 30.4k tok/s
+[    263s] step 120/458 | loss 1.8215 | ce 3.1937 | kl 0.4493 | lr 3.00e-04 | 31.0k tok/s
+[    301s] step 140/458 | loss 1.8107 | ce 3.1811 | kl 0.4403 | lr 3.00e-04 | 31.5k tok/s
+[    339s] step 160/458 | loss 1.8201 | ce 3.1988 | kl 0.4414 | lr 3.00e-04 | 31.8k tok/s
+[    377s] step 180/458 | loss 1.8185 | ce 3.1991 | kl 0.4380 | lr 3.00e-04 | 32.1k tok/s
+[    414s] step 200/458 | loss 1.8037 | ce 3.1778 | kl 0.4297 | lr 3.00e-04 | 32.4k tok/s
+[    452s] step 220/458 | loss 1.8025 | ce 3.1639 | kl 0.4410 | lr 3.00e-04 | 32.5k tok/s
+[    490s] step 240/458 | loss 1.8024 | ce 3.1754 | kl 0.4294 | lr 3.00e-04 | 32.7k tok/s
+[    528s] step 260/458 | loss 1.8082 | ce 3.1857 | kl 0.4306 | lr 3.00e-04 | 32.8k tok/s
+[    566s] step 280/458 | loss 1.7905 | ce 3.1636 | kl 0.4174 | lr 3.00e-04 | 33.0k tok/s
+[    604s] step 300/458 | loss 1.8090 | ce 3.1913 | kl 0.4266 | lr 3.00e-04 | 33.1k tok/s
+[    642s] step 320/458 | loss 1.7986 | ce 3.1793 | kl 0.4180 | lr 3.00e-04 | 33.2k tok/s
+[    680s] step 340/458 | loss 1.7999 | ce 3.1711 | kl 0.4287 | lr 3.00e-04 | 33.2k tok/s
+[    717s] step 360/458 | loss 1.7917 | ce 3.1664 | kl 0.4169 | lr 3.00e-04 | 33.3k tok/s
+[    755s] step 380/458 | loss 1.7738 | ce 3.1336 | kl 0.4141 | lr 2.58e-04 | 33.4k tok/s
+[    793s] step 400/458 | loss 1.7934 | ce 3.1852 | kl 0.4016 | lr 1.92e-04 | 33.4k tok/s
+[    831s] step 420/458 | loss 1.7563 | ce 3.1291 | kl 0.3835 | lr 1.27e-04 | 33.5k tok/s
+[    869s] step 440/458 | loss 1.7468 | ce 3.1164 | kl 0.3773 | lr 6.20e-05 | 33.5k tok/s
+[    903s] step 458/458 | loss 1.7412 | ce 3.1149 | kl 0.3674 | lr 3.26e-06 | 33.6k tok/s
+[    903s] training done: 30.0M tokens, 15.1 min from start (33.6k tok/s in the loop, compilation included)
+[    940s] B3-init-merge                math 3.0441 | code 3.0746 | medicine 2.8337 | history 3.5023 | mean 3.1137  [37s]
+[    941s] saved /home/ubuntu/btm/runs/B3-init-merge/model.bin and model_def.py

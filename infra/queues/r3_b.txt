@@ -1,0 +1,4 @@
+# Round 3, lane B: the C1 MoE compiled (throughput, same result expected), and LR 2e-4.
+cat models/*.bin pool/*.bin > /dev/null
+python3 experiments/train.py --name C2-compiled --student moe --init generalist --alpha 1.0 --tau 1 --tokens 30e6 --lr 1e-4
+python3 experiments/train.py --name C2-lr2e-4 --student moe --init generalist --alpha 1.0 --tau 1 --tokens 30e6 --lr 2e-4

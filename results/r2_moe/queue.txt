@@ -1,0 +1,7 @@
+# Round 2, lane 2: mixture-of-MLPs student (method C), distilled and with plain CE.
+cat models/*.bin pool/*.bin > /dev/null
+python3 experiments/train.py --name smoke-moe --student moe --init generalist --alpha 1.0 --tokens 1e6 --router-warmup 8 --max-windows 4 --log-every 4
+python3 code/create_submission.py runs/smoke-moe
+python3 experiments/train.py --name C1-moe-kl --also-record B5-moe --student moe --init generalist --alpha 1.0 --tau 1 --lr 1e-4 --tokens 30e6
+python3 code/create_submission.py runs/C1-moe-kl
+python3 experiments/train.py --name C1-moe-ce --student moe --init generalist --alpha 0 --lr 1e-4 --tokens 30e6

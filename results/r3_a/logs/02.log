@@ -1,0 +1,14 @@
+[      0s] settings: {'name': 'smoke-moe3', 'also_record': [], 'init': 'generalist', 'student': 'moe', 'extra_layers': 3, 'router_weight': 0.1, 'router_warmup': 8, 'router_input': 'prefix', 'dense_layers': 2, 'alpha': 1.0, 'tau': 1.0, 'tokens': 1000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 4, 'eval_every': 0, 'max_windows': 4, 'no_compile': False, 'no_save': False, 'out': None}
+[      4s] student: generalist
+[     11s] MoE student: trunk generalist, experts math, code, medicine, history, router input prefix, dense layers 2
+[     11s] student parameters: 266,994,472
+[     15s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[     44s] 16 steps x 65,536 tokens = 1.0M tokens; decay from step 13
+[    190s] step 4/16 | loss 0.8919 | ce 3.4858 | kl 0.7533 | router loss 1.386 acc 0.306 | lr 6.00e-05 | 1.8k tok/s
+[    200s] step 8/16 | loss 0.7416 | ce 3.4186 | kl 0.6031 | router loss 1.385 acc 0.283 | lr 1.20e-04 | 3.4k tok/s
+[    213s] step 12/16 | loss 0.8504 | ce 3.4362 | kl 0.7120 | router loss 1.384 acc 0.345 | lr 1.80e-04 | 4.6k tok/s
+[    223s] step 16/16 | loss 0.7742 | ce 3.4218 | kl 0.6363 | router loss 1.379 acc 0.451 | lr 2.40e-04 | 5.8k tok/s
+[    223s] training done: 1.0M tokens, 3.7 min from start (5.8k tok/s in the loop, compilation included)
+[    230s] dev routing accuracy (share of tokens sent to their domain's expert, by layer): [0.286, 0.25, 0.473, 0.338, 0.446, 0.759, 0.711, 0.507, 0.435, 0.494]
+[    230s] smoke-moe3                   math 3.3414 | code 3.3594 | medicine 2.8523 | history 3.9024 | mean 3.3639 (subset)  [5s]
+[    231s] saved /home/ubuntu/btm/runs/smoke-moe3/model.pt, students.py and model_def.py

@@ -1,0 +1,75 @@
+[      0s] settings: {'name': 'A4-gen-ce-90M', 'also_record': [], 'init': 'generalist', 'alpha': 0.0, 'tau': 1.0, 'tokens': 90000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      2s] student: generalist
+[      3s] 1374 steps x 65,536 tokens = 90.0M tokens; decay from step 1099
+[     32s] step 20/1374 | loss 3.1845 | ce 3.1845 | kl 0.0000 | lr 3.00e-04 | 45.3k tok/s
+[     59s] step 40/1374 | loss 3.2567 | ce 3.2567 | kl 0.0000 | lr 3.00e-04 | 46.9k tok/s
+[     86s] step 60/1374 | loss 3.2428 | ce 3.2428 | kl 0.0000 | lr 3.00e-04 | 47.4k tok/s
+[    113s] step 80/1374 | loss 3.2709 | ce 3.2709 | kl 0.0000 | lr 3.00e-04 | 47.7k tok/s
+[    140s] step 100/1374 | loss 3.2752 | ce 3.2752 | kl 0.0000 | lr 3.00e-04 | 47.9k tok/s
+[    167s] step 120/1374 | loss 3.2484 | ce 3.2484 | kl 0.0000 | lr 3.00e-04 | 48.0k tok/s
+[    194s] step 140/1374 | loss 3.2378 | ce 3.2378 | kl 0.0000 | lr 3.00e-04 | 48.1k tok/s
+[    221s] step 160/1374 | loss 3.2613 | ce 3.2613 | kl 0.0000 | lr 3.00e-04 | 48.1k tok/s
+[    248s] step 180/1374 | loss 3.2590 | ce 3.2590 | kl 0.0000 | lr 3.00e-04 | 48.2k tok/s
+[    275s] step 200/1374 | loss 3.2398 | ce 3.2398 | kl 0.0000 | lr 3.00e-04 | 48.2k tok/s
+[    302s] step 220/1374 | loss 3.2296 | ce 3.2296 | kl 0.0000 | lr 3.00e-04 | 48.3k tok/s
+[    329s] step 240/1374 | loss 3.2375 | ce 3.2375 | kl 0.0000 | lr 3.00e-04 | 48.3k tok/s
+[    356s] step 260/1374 | loss 3.2510 | ce 3.2510 | kl 0.0000 | lr 3.00e-04 | 48.3k tok/s
+[    383s] step 280/1374 | loss 3.2289 | ce 3.2289 | kl 0.0000 | lr 3.00e-04 | 48.3k tok/s
+[    410s] step 300/1374 | loss 3.2577 | ce 3.2577 | kl 0.0000 | lr 3.00e-04 | 48.3k tok/s
+[    437s] step 320/1374 | loss 3.2463 | ce 3.2463 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    464s] step 340/1374 | loss 3.2415 | ce 3.2415 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    491s] step 360/1374 | loss 3.2339 | ce 3.2339 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    518s] step 380/1374 | loss 3.2031 | ce 3.2031 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    545s] step 400/1374 | loss 3.2651 | ce 3.2651 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    572s] step 420/1374 | loss 3.2199 | ce 3.2199 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    599s] step 440/1374 | loss 3.2233 | ce 3.2233 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    626s] step 460/1374 | loss 3.2336 | ce 3.2336 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    653s] step 480/1374 | loss 3.2204 | ce 3.2204 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    680s] step 500/1374 | loss 3.2347 | ce 3.2347 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    707s] step 520/1374 | loss 3.2241 | ce 3.2241 | kl 0.0000 | lr 3.00e-04 | 48.4k tok/s
+[    734s] step 540/1374 | loss 3.2113 | ce 3.2113 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    761s] step 560/1374 | loss 3.2453 | ce 3.2453 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    788s] step 580/1374 | loss 3.2393 | ce 3.2393 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    815s] step 600/1374 | loss 3.2228 | ce 3.2228 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    842s] step 620/1374 | loss 3.2163 | ce 3.2163 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    869s] step 640/1374 | loss 3.1829 | ce 3.1829 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    896s] step 660/1374 | loss 3.2117 | ce 3.2117 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    923s] step 680/1374 | loss 3.2289 | ce 3.2289 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    950s] step 700/1374 | loss 3.2074 | ce 3.2074 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[    977s] step 720/1374 | loss 3.2290 | ce 3.2290 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1003s] step 740/1374 | loss 3.2280 | ce 3.2280 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1030s] step 760/1374 | loss 3.2213 | ce 3.2213 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1057s] step 780/1374 | loss 3.2233 | ce 3.2233 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1084s] step 800/1374 | loss 3.2027 | ce 3.2027 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1111s] step 820/1374 | loss 3.1716 | ce 3.1716 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1138s] step 840/1374 | loss 3.2169 | ce 3.2169 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1165s] step 860/1374 | loss 3.2203 | ce 3.2203 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1192s] step 880/1374 | loss 3.1798 | ce 3.1798 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1219s] step 900/1374 | loss 3.2030 | ce 3.2030 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1246s] step 920/1374 | loss 3.2119 | ce 3.2119 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1273s] step 940/1374 | loss 3.1947 | ce 3.1947 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1300s] step 960/1374 | loss 3.1908 | ce 3.1908 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1327s] step 980/1374 | loss 3.1885 | ce 3.1885 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1354s] step 1000/1374 | loss 3.2341 | ce 3.2341 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1381s] step 1020/1374 | loss 3.2017 | ce 3.2017 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1408s] step 1040/1374 | loss 3.1926 | ce 3.1926 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1435s] step 1060/1374 | loss 3.1885 | ce 3.1885 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1462s] step 1080/1374 | loss 3.1951 | ce 3.1951 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1489s] step 1100/1374 | loss 3.2085 | ce 3.2085 | kl 0.0000 | lr 3.00e-04 | 48.5k tok/s
+[   1516s] step 1120/1374 | loss 3.1532 | ce 3.1532 | kl 0.0000 | lr 2.78e-04 | 48.5k tok/s
+[   1543s] step 1140/1374 | loss 3.1970 | ce 3.1970 | kl 0.0000 | lr 2.56e-04 | 48.5k tok/s
+[   1570s] step 1160/1374 | loss 3.1975 | ce 3.1975 | kl 0.0000 | lr 2.35e-04 | 48.5k tok/s
+[   1597s] step 1180/1374 | loss 3.1788 | ce 3.1788 | kl 0.0000 | lr 2.13e-04 | 48.5k tok/s
+[   1624s] step 1200/1374 | loss 3.1435 | ce 3.1435 | kl 0.0000 | lr 1.91e-04 | 48.5k tok/s
+[   1651s] step 1220/1374 | loss 3.1663 | ce 3.1663 | kl 0.0000 | lr 1.69e-04 | 48.5k tok/s
+[   1678s] step 1240/1374 | loss 3.1597 | ce 3.1597 | kl 0.0000 | lr 1.47e-04 | 48.5k tok/s
+[   1705s] step 1260/1374 | loss 3.1594 | ce 3.1594 | kl 0.0000 | lr 1.25e-04 | 48.5k tok/s
+[   1732s] step 1280/1374 | loss 3.1331 | ce 3.1331 | kl 0.0000 | lr 1.04e-04 | 48.5k tok/s
+[   1759s] step 1300/1374 | loss 3.1111 | ce 3.1111 | kl 0.0000 | lr 8.18e-05 | 48.5k tok/s
+[   1786s] step 1320/1374 | loss 3.1285 | ce 3.1285 | kl 0.0000 | lr 6.00e-05 | 48.5k tok/s
+[   1813s] step 1340/1374 | loss 3.1176 | ce 3.1176 | kl 0.0000 | lr 3.82e-05 | 48.5k tok/s
+[   1840s] step 1360/1374 | loss 3.0848 | ce 3.0848 | kl 0.0000 | lr 1.64e-05 | 48.5k tok/s
+[   1859s] step 1374/1374 | loss 3.1511 | ce 3.1511 | kl 0.0000 | lr 1.09e-06 | 48.5k tok/s
+[   1859s] training done: 90.0M tokens, 31.0 min from start (48.5k tok/s in the loop, compilation included)
+[   1896s] A4-gen-ce-90M                math 3.0512 | code 3.0839 | medicine 2.8695 | history 3.5379 | mean 3.1356  [37s]
+[   1897s] saved /home/ubuntu/btm/runs/A4-gen-ce-90M/model.bin and model_def.py

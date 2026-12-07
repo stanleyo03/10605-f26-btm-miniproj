@@ -1,0 +1,7 @@
+# Round 2, lane 1: student size, dense. All B5/C1 runs: generalist init, KL only (alpha 1, tau 1), LR 1e-4, 30M tokens.
+cat models/*.bin pool/*.bin > /dev/null
+python3 experiments/train.py --name smoke-deep --student deep --init generalist --alpha 1.0 --tokens 1e6 --max-windows 4 --log-every 4
+python3 code/create_submission.py runs/smoke-deep
+python3 experiments/train.py --name B5-dense124 --student gpt --init generalist --alpha 1.0 --tau 1 --lr 1e-4 --tokens 30e6
+python3 experiments/train.py --name B5-deep15 --student deep --extra-layers 3 --init generalist --alpha 1.0 --tau 1 --lr 1e-4 --tokens 30e6
+python3 code/create_submission.py runs/B5-deep15

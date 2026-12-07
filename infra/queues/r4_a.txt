@@ -1,0 +1,4 @@
+# Round 4, lane a: final-recipe candidate (MoE, layers 1-2 dense, token router, LR 2e-4, KL only, 150M tokens, <= 2 h).
+cat models/*.bin pool/*.bin > /dev/null
+python3 experiments/train.py --name R4-a-token --student moe --init generalist --alpha 1.0 --tau 1 --tokens 150e6 --lr 2e-4 --dense-layers 2 --router-input token
+python3 code/create_submission.py runs/R4-a-token

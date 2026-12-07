@@ -1,0 +1,6 @@
+# Round 1: B1 distillation rows and B2 at tau = 1. B1-mix-30M is also the generalist row of B3 and the 30M point of B4.
+cat models/*.bin pool/*.bin > /dev/null
+python3 experiments/train.py --name B1-kl-30M --also-record B2-a1.00-t1 --init generalist --alpha 1.0 --tau 1 --tokens 30e6
+python3 experiments/train.py --name B1-mix-30M --also-record B2-a0.50-t1 B3-init-generalist B4-30M --init generalist --alpha 0.5 --tau 1 --tokens 30e6
+python3 experiments/train.py --name B2-a0.25-t1 --init generalist --alpha 0.25 --tau 1 --tokens 30e6
+python3 experiments/train.py --name B2-a0.75-t1 --init generalist --alpha 0.75 --tau 1 --tokens 30e6

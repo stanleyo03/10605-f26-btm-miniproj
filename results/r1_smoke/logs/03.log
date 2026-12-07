@@ -1,0 +1,15 @@
+[      0s] settings: {'name': 'smoke-ce', 'also_record': [], 'init': 'generalist', 'alpha': 0.0, 'tau': 1.0, 'tokens': 2000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 5, 'eval_every': 10, 'max_windows': 4, 'no_compile': False, 'no_save': True, 'out': None}
+[      4s] student: generalist
+[     38s] 31 steps x 65,536 tokens = 2.0M tokens; decay from step 25
+[    168s] step 5/31 | loss 3.1177 | ce 3.1177 | kl 0.0000 | lr 7.50e-05 | 2.5k tok/s
+[    175s] step 10/31 | loss 3.1903 | ce 3.1903 | kl 0.0000 | lr 1.50e-04 | 4.8k tok/s
+[    176s] quick dev math 3.2269 | code 3.1696 | medicine 2.7845 | history 3.6534 | mean 3.2086
+[    183s] step 15/31 | loss 3.1916 | ce 3.1916 | kl 0.0000 | lr 2.25e-04 | 6.8k tok/s
+[    189s] step 20/31 | loss 3.2383 | ce 3.2383 | kl 0.0000 | lr 3.00e-04 | 8.7k tok/s
+[    191s] quick dev math 3.2608 | code 3.1945 | medicine 2.8248 | history 3.6909 | mean 3.2427
+[    197s] step 25/31 | loss 3.2003 | ce 3.2003 | kl 0.0000 | lr 3.00e-04 | 10.3k tok/s
+[    204s] step 30/31 | loss 3.2359 | ce 3.2359 | kl 0.0000 | lr 1.00e-04 | 11.9k tok/s
+[    205s] quick dev math 3.2659 | code 3.1979 | medicine 2.8357 | history 3.6935 | mean 3.2483
+[    207s] step 31/31 | loss 3.3299 | ce 3.3299 | kl 0.0000 | lr 5.00e-05 | 12.1k tok/s
+[    207s] training done: 2.0M tokens, 3.4 min from start (12.1k tok/s in the loop, compilation included)
+[    207s] smoke-ce                     math 3.1726 | code 3.1449 | medicine 2.8328 | history 3.6948 | mean 3.2113 (subset)  [0s]

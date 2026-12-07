@@ -1,0 +1,7 @@
+# Round 1: plain-CE controls (A4 generalist rows, B1 CE rows) and B3 from the seed.
+cat models/*.bin pool/*.bin > /dev/null
+python3 experiments/train.py --name A4-gen-ce-30M --also-record B1-ce-30M --init generalist --tokens 30e6
+python3 experiments/train.py --name B1-ce-35M --init generalist --tokens 35e6
+python3 experiments/train.py --name A4-gen-ce-90M --init generalist --tokens 90e6
+python3 experiments/train.py --name B3-init-seed --init seed --alpha 0.5 --tau 1 --tokens 30e6
+python3 experiments/train.py --name A4-gen-ce-30M-lr1e-4 --init generalist --tokens 30e6 --lr 1e-4

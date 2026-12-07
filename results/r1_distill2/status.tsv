@@ -1,0 +1,6 @@
+1	0	1	cat models/*.bin pool/*.bin > /dev/null
+2	0	937	python3 experiments/train.py --name B2-a0.50-t2 --init generalist --alpha 0.5 --tau 2 --tokens 30e6
+3	0	934	python3 experiments/train.py --name B2-a1.00-t2 --init generalist --alpha 1.0 --tau 2 --tokens 30e6
+4	0	937	python3 experiments/train.py --name B2-a0.50-t4 --init generalist --alpha 0.5 --tau 4 --tokens 30e6
+5	0	933	python3 experiments/train.py --name B2-a1.00-t4 --init generalist --alpha 1.0 --tau 4 --tokens 30e6
+6	0	925	python3 experiments/train.py --name B2-a0.50-t1-lr1e-4 --init generalist --alpha 0.5 --tau 1 --tokens 30e6 --lr 1e-4

@@ -1,0 +1,30 @@
+[      0s] settings: {'name': 'B2-a0.50-t4', 'also_record': [], 'init': 'generalist', 'alpha': 0.5, 'tau': 4.0, 'tokens': 30000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      2s] student: generalist
+[      6s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[      8s] 458 steps x 65,536 tokens = 30.0M tokens; decay from step 366
+[     65s] step 20/458 | loss 1.9913 | ce 3.2073 | kl 0.7753 | lr 3.00e-04 | 23.1k tok/s
+[    103s] step 40/458 | loss 1.9474 | ce 3.2476 | kl 0.6472 | lr 3.00e-04 | 27.7k tok/s
+[    141s] step 60/458 | loss 1.9176 | ce 3.2244 | kl 0.6107 | lr 3.00e-04 | 29.7k tok/s
+[    179s] step 80/458 | loss 1.9192 | ce 3.2503 | kl 0.5881 | lr 3.00e-04 | 30.7k tok/s
+[    216s] step 100/458 | loss 1.9122 | ce 3.2531 | kl 0.5713 | lr 3.00e-04 | 31.4k tok/s
+[    254s] step 120/458 | loss 1.8965 | ce 3.2258 | kl 0.5672 | lr 3.00e-04 | 31.9k tok/s
+[    292s] step 140/458 | loss 1.8847 | ce 3.2141 | kl 0.5554 | lr 3.00e-04 | 32.3k tok/s
+[    330s] step 160/458 | loss 1.8902 | ce 3.2334 | kl 0.5469 | lr 3.00e-04 | 32.5k tok/s
+[    368s] step 180/458 | loss 1.8880 | ce 3.2338 | kl 0.5423 | lr 3.00e-04 | 32.8k tok/s
+[    406s] step 200/458 | loss 1.8760 | ce 3.2146 | kl 0.5374 | lr 3.00e-04 | 32.9k tok/s
+[    444s] step 220/458 | loss 1.8675 | ce 3.2006 | kl 0.5344 | lr 3.00e-04 | 33.1k tok/s
+[    482s] step 240/458 | loss 1.8703 | ce 3.2134 | kl 0.5272 | lr 3.00e-04 | 33.2k tok/s
+[    520s] step 260/458 | loss 1.8727 | ce 3.2242 | kl 0.5213 | lr 3.00e-04 | 33.3k tok/s
+[    558s] step 280/458 | loss 1.8579 | ce 3.2019 | kl 0.5140 | lr 3.00e-04 | 33.4k tok/s
+[    596s] step 300/458 | loss 1.8723 | ce 3.2297 | kl 0.5150 | lr 3.00e-04 | 33.5k tok/s
+[    634s] step 320/458 | loss 1.8641 | ce 3.2190 | kl 0.5091 | lr 3.00e-04 | 33.5k tok/s
+[    672s] step 340/458 | loss 1.8610 | ce 3.2125 | kl 0.5095 | lr 3.00e-04 | 33.6k tok/s
+[    710s] step 360/458 | loss 1.8563 | ce 3.2076 | kl 0.5051 | lr 3.00e-04 | 33.6k tok/s
+[    747s] step 380/458 | loss 1.8398 | ce 3.1757 | kl 0.5040 | lr 2.58e-04 | 33.7k tok/s
+[    785s] step 400/458 | loss 1.8590 | ce 3.2255 | kl 0.4925 | lr 1.92e-04 | 33.7k tok/s
+[    823s] step 420/458 | loss 1.8265 | ce 3.1689 | kl 0.4842 | lr 1.27e-04 | 33.8k tok/s
+[    861s] step 440/458 | loss 1.8171 | ce 3.1551 | kl 0.4791 | lr 6.20e-05 | 33.8k tok/s
+[    895s] step 458/458 | loss 1.8135 | ce 3.1534 | kl 0.4735 | lr 3.26e-06 | 33.8k tok/s
+[    895s] training done: 30.0M tokens, 14.9 min from start (33.8k tok/s in the loop, compilation included)
+[    933s] B2-a0.50-t4                  math 3.0876 | code 3.1197 | medicine 2.8603 | history 3.5428 | mean 3.1526  [37s]
+[    933s] saved /home/ubuntu/btm/runs/B2-a0.50-t4/model.bin and model_def.py

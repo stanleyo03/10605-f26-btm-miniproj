@@ -1,0 +1,6 @@
+1	0	388	cat models/*.bin pool/*.bin > /dev/null
+2	0	934	python3 experiments/train.py --name A4-gen-ce-30M --also-record B1-ce-30M --init generalist --tokens 30e6
+3	0	768	python3 experiments/train.py --name B1-ce-35M --init generalist --tokens 35e6
+4	0	1899	python3 experiments/train.py --name A4-gen-ce-90M --init generalist --tokens 90e6
+5	0	944	python3 experiments/train.py --name B3-init-seed --init seed --alpha 0.5 --tau 1 --tokens 30e6
+6	0	664	python3 experiments/train.py --name A4-gen-ce-30M-lr1e-4 --init generalist --tokens 30e6 --lr 1e-4

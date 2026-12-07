@@ -1,0 +1,4 @@
+smoke-A1-avg-4experts+generalist math 3.2407 | code 3.2731 | medicine 3.2673 | history 3.9506 | mean 3.4329 (subset)  [18s]  merge 4s
+smoke-A2-gen-lam0.10         math 5.2398 | code 5.2729 | medicine 5.1617 | history 5.8523 | mean 5.3817 (subset)  [0s]  merge 3s
+smoke-A3-gen-d0.5-lam1.0     math 9.7959 | code 9.9405 | medicine 10.2534 | history 10.7520 | mean 10.1855 (subset)  [0s]  merge 7s
+best merge: smoke-A1-avg-4experts+generalist (mean 3.4329) -> /home/ubuntu/btm/results/r1_smoke/best_merge.json

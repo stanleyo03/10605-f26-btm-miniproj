@@ -1,0 +1,5 @@
+1	0	428	cat models/*.bin pool/*.bin > /dev/null
+2	0	171	python3 experiments/merge_sweep.py --quick
+3	0	211	python3 experiments/train.py --name smoke-ce --init generalist --tokens 2e6 --max-windows 4 --no-save --eval-every 10 --log-every 5
+4	0	100	python3 experiments/train.py --name smoke-kl --init merge:results/r1_smoke/best_merge.json --alpha 0.5 --tau 2 --tokens 2e6 --max-windows 4 --log-every 5
+5	0	45	python3 code/create_submission.py runs/smoke-kl
