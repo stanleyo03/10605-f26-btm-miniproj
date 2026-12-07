@@ -1,0 +1,4 @@
+# Round 1, lane B (the account allows only 2 GPU instances): these queues one after another.
+bash infra/run_queue.sh infra/queues/r1_ce.txt
+bash infra/run_queue.sh infra/queues/r1_distill1.txt
+bash infra/run_queue.sh infra/queues/r1_budget180.txt

@@ -1,0 +1,5 @@
+1	0	5	nvidia-smi
+2	0	717	python3 code/fast_eval.py --baselines
+3	0	4	python3 solutions/average_experts.py --out runs/average
+4	0	46	python3 code/create_submission.py runs/average
+5	0	41	python3 code/fast_eval.py --solution runs/average --name A1-average-4-experts --train-hours 0

@@ -1,0 +1,29 @@
+[      0s] settings: {'name': 'A4-gen-ce-30M', 'also_record': ['B1-ce-30M'], 'init': 'generalist', 'alpha': 0.0, 'tau': 1.0, 'tokens': 30000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      7s] student: generalist
+[     33s] 458 steps x 65,536 tokens = 30.0M tokens; decay from step 366
+[    179s] step 20/458 | loss 3.1845 | ce 3.1845 | kl 0.0000 | lr 3.00e-04 | 9.0k tok/s
+[    206s] step 40/458 | loss 3.2577 | ce 3.2577 | kl 0.0000 | lr 3.00e-04 | 15.2k tok/s
+[    233s] step 60/458 | loss 3.2426 | ce 3.2426 | kl 0.0000 | lr 3.00e-04 | 19.7k tok/s
+[    260s] step 80/458 | loss 3.2710 | ce 3.2710 | kl 0.0000 | lr 3.00e-04 | 23.1k tok/s
+[    287s] step 100/458 | loss 3.2752 | ce 3.2752 | kl 0.0000 | lr 3.00e-04 | 25.8k tok/s
+[    314s] step 120/458 | loss 3.2486 | ce 3.2486 | kl 0.0000 | lr 3.00e-04 | 28.0k tok/s
+[    341s] step 140/458 | loss 3.2378 | ce 3.2378 | kl 0.0000 | lr 3.00e-04 | 29.8k tok/s
+[    368s] step 160/458 | loss 3.2622 | ce 3.2622 | kl 0.0000 | lr 3.00e-04 | 31.3k tok/s
+[    395s] step 180/458 | loss 3.2594 | ce 3.2594 | kl 0.0000 | lr 3.00e-04 | 32.6k tok/s
+[    422s] step 200/458 | loss 3.2397 | ce 3.2397 | kl 0.0000 | lr 3.00e-04 | 33.7k tok/s
+[    449s] step 220/458 | loss 3.2302 | ce 3.2302 | kl 0.0000 | lr 3.00e-04 | 34.7k tok/s
+[    476s] step 240/458 | loss 3.2380 | ce 3.2380 | kl 0.0000 | lr 3.00e-04 | 35.5k tok/s
+[    503s] step 260/458 | loss 3.2517 | ce 3.2517 | kl 0.0000 | lr 3.00e-04 | 36.3k tok/s
+[    530s] step 280/458 | loss 3.2285 | ce 3.2285 | kl 0.0000 | lr 3.00e-04 | 36.9k tok/s
+[    557s] step 300/458 | loss 3.2575 | ce 3.2575 | kl 0.0000 | lr 3.00e-04 | 37.5k tok/s
+[    584s] step 320/458 | loss 3.2461 | ce 3.2461 | kl 0.0000 | lr 3.00e-04 | 38.1k tok/s
+[    611s] step 340/458 | loss 3.2414 | ce 3.2414 | kl 0.0000 | lr 3.00e-04 | 38.6k tok/s
+[    638s] step 360/458 | loss 3.2337 | ce 3.2337 | kl 0.0000 | lr 3.00e-04 | 39.0k tok/s
+[    665s] step 380/458 | loss 3.2016 | ce 3.2016 | kl 0.0000 | lr 2.58e-04 | 39.4k tok/s
+[    692s] step 400/458 | loss 3.2522 | ce 3.2522 | kl 0.0000 | lr 1.92e-04 | 39.8k tok/s
+[    719s] step 420/458 | loss 3.1915 | ce 3.1915 | kl 0.0000 | lr 1.27e-04 | 40.1k tok/s
+[    746s] step 440/458 | loss 3.1755 | ce 3.1755 | kl 0.0000 | lr 6.20e-05 | 40.5k tok/s
+[    771s] step 458/458 | loss 3.1724 | ce 3.1724 | kl 0.0000 | lr 3.26e-06 | 40.7k tok/s
+[    771s] training done: 30.0M tokens, 12.8 min from start (40.7k tok/s in the loop, compilation included)
+[    814s] A4-gen-ce-30M                math 3.1098 | code 3.1427 | medicine 2.8781 | history 3.5723 | mean 3.1757  [44s]
+[    815s] saved /home/ubuntu/btm/runs/A4-gen-ce-30M/model.bin and model_def.py

@@ -1,0 +1,33 @@
+[      0s] settings: {'name': 'C1-moe-kl', 'also_record': ['B5-moe'], 'init': 'generalist', 'student': 'moe', 'extra_layers': 3, 'router_weight': 0.1, 'router_warmup': 50, 'alpha': 1.0, 'tau': 1.0, 'tokens': 30000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0001, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      2s] student: generalist
+[      9s] MoE student: trunk generalist, experts math, code, medicine, history
+[      9s] student parameters: 295,344,432
+[     13s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[     15s] 458 steps x 65,536 tokens = 30.0M tokens; decay from step 366
+[     67s] step 20/458 | loss 0.6685 | ce 3.3090 | kl 0.5299 | router loss 1.386 acc 0.300 | lr 1.00e-04 | 25.1k tok/s
+[    112s] step 40/458 | loss 0.4913 | ce 3.1560 | kl 0.3534 | router loss 1.379 acc 0.356 | lr 1.00e-04 | 26.8k tok/s
+[    160s] step 60/458 | loss 0.5574 | ce 3.1924 | kl 0.4209 | router loss 1.365 acc 0.448 | lr 1.00e-04 | 27.0k tok/s
+[    210s] step 80/458 | loss 0.5580 | ce 3.2137 | kl 0.4238 | router loss 1.342 acc 0.574 | lr 1.00e-04 | 26.8k tok/s
+[    261s] step 100/458 | loss 0.4939 | ce 3.1633 | kl 0.3629 | router loss 1.310 acc 0.654 | lr 1.00e-04 | 26.6k tok/s
+[    311s] step 120/458 | loss 0.4677 | ce 3.1108 | kl 0.3410 | router loss 1.267 acc 0.692 | lr 1.00e-04 | 26.5k tok/s
+[    361s] step 140/458 | loss 0.4386 | ce 3.0884 | kl 0.3181 | router loss 1.205 acc 0.729 | lr 1.00e-04 | 26.5k tok/s
+[    412s] step 160/458 | loss 0.4200 | ce 3.0921 | kl 0.3060 | router loss 1.140 acc 0.749 | lr 1.00e-04 | 26.4k tok/s
+[    462s] step 180/458 | loss 0.4024 | ce 3.0908 | kl 0.2961 | router loss 1.063 acc 0.774 | lr 1.00e-04 | 26.4k tok/s
+[    513s] step 200/458 | loss 0.3836 | ce 3.0648 | kl 0.2842 | router loss 0.994 acc 0.784 | lr 1.00e-04 | 26.3k tok/s
+[    563s] step 220/458 | loss 0.3782 | ce 3.0455 | kl 0.2858 | router loss 0.924 acc 0.805 | lr 1.00e-04 | 26.3k tok/s
+[    613s] step 240/458 | loss 0.3599 | ce 3.0540 | kl 0.2726 | router loss 0.873 acc 0.810 | lr 1.00e-04 | 26.3k tok/s
+[    664s] step 260/458 | loss 0.3455 | ce 3.0573 | kl 0.2647 | router loss 0.809 acc 0.824 | lr 1.00e-04 | 26.2k tok/s
+[    714s] step 280/458 | loss 0.3305 | ce 3.0422 | kl 0.2549 | router loss 0.756 acc 0.828 | lr 1.00e-04 | 26.2k tok/s
+[    764s] step 300/458 | loss 0.3283 | ce 3.0645 | kl 0.2572 | router loss 0.710 acc 0.833 | lr 1.00e-04 | 26.2k tok/s
+[    815s] step 320/458 | loss 0.3163 | ce 3.0515 | kl 0.2488 | router loss 0.675 acc 0.832 | lr 1.00e-04 | 26.2k tok/s
+[    865s] step 340/458 | loss 0.3120 | ce 3.0333 | kl 0.2510 | router loss 0.610 acc 0.849 | lr 1.00e-04 | 26.2k tok/s
+[    915s] step 360/458 | loss 0.3009 | ce 3.0356 | kl 0.2424 | router loss 0.585 acc 0.846 | lr 1.00e-04 | 26.2k tok/s
+[    965s] step 380/458 | loss 0.2933 | ce 2.9997 | kl 0.2375 | router loss 0.558 acc 0.848 | lr 8.59e-05 | 26.2k tok/s
+[   1016s] step 400/458 | loss 0.2837 | ce 3.0568 | kl 0.2307 | router loss 0.530 acc 0.849 | lr 6.41e-05 | 26.2k tok/s
+[   1066s] step 420/458 | loss 0.2688 | ce 3.0123 | kl 0.2193 | router loss 0.495 acc 0.857 | lr 4.24e-05 | 26.2k tok/s
+[   1116s] step 440/458 | loss 0.2651 | ce 3.0052 | kl 0.2162 | router loss 0.489 acc 0.857 | lr 2.07e-05 | 26.2k tok/s
+[   1161s] step 458/458 | loss 0.2614 | ce 3.0066 | kl 0.2134 | router loss 0.480 acc 0.857 | lr 1.09e-06 | 26.2k tok/s
+[   1161s] training done: 30.0M tokens, 19.4 min from start (26.2k tok/s in the loop, compilation included)
+[   1207s] dev routing accuracy (share of tokens sent to their domain's expert, by layer): [0.321, 0.314, 0.946, 0.945, 0.944, 0.946, 0.946, 0.947, 0.945, 0.945, 0.944, 0.946]
+[   1207s] C1-moe-kl                    math 2.8987 | code 2.9462 | medicine 2.7352 | history 3.3819 | mean 2.9905  [45s]
+[   1208s] saved /home/ubuntu/btm/runs/C1-moe-kl/model.pt, students.py and model_def.py

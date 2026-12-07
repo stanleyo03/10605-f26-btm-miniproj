@@ -1,0 +1,14 @@
+{
+ "name": "smoke-A1-avg-4experts+generalist",
+ "spec": {
+  "method": "average",
+  "members": [
+   "expert_math",
+   "expert_code",
+   "expert_medicine",
+   "expert_history",
+   "generalist"
+  ]
+ },
+ "mean": 3.432903826236725
+}

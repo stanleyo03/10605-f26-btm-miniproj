@@ -1,0 +1,38 @@
+[      0s] settings: {'name': 'C2-dense2', 'also_record': [], 'init': 'generalist', 'student': 'moe', 'extra_layers': 3, 'router_weight': 0.1, 'router_warmup': 50, 'router_input': 'token', 'dense_layers': 2, 'alpha': 1.0, 'tau': 1.0, 'tokens': 30000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0001, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      2s] student: generalist
+[      9s] MoE student: trunk generalist, experts math, code, medicine, history, router input token, dense layers 2
+[      9s] student parameters: 266,994,472
+[     13s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[     15s] 458 steps x 65,536 tokens = 30.0M tokens; decay from step 366
+[     66s] step 20/458 | loss 0.7280 | ce 3.3657 | kl 0.5895 | router loss 1.385 acc 0.303 | lr 1.00e-04 | 25.8k tok/s
+[    110s] step 40/458 | loss 0.5049 | ce 3.1663 | kl 0.3673 | router loss 1.376 acc 0.388 | lr 1.00e-04 | 27.6k tok/s
+[    157s] step 60/458 | loss 0.5455 | ce 3.1787 | kl 0.4102 | router loss 1.354 acc 0.484 | lr 1.00e-04 | 27.8k tok/s
+[    206s] step 80/458 | loss 0.5303 | ce 3.1862 | kl 0.3983 | router loss 1.320 acc 0.664 | lr 1.00e-04 | 27.5k tok/s
+[    255s] step 100/458 | loss 0.4663 | ce 3.1383 | kl 0.3395 | router loss 1.268 acc 0.779 | lr 1.00e-04 | 27.3k tok/s
+[    304s] step 120/458 | loss 0.4392 | ce 3.0887 | kl 0.3196 | router loss 1.196 acc 0.830 | lr 1.00e-04 | 27.2k tok/s
+[    353s] step 140/458 | loss 0.4084 | ce 3.0689 | kl 0.2989 | router loss 1.094 acc 0.872 | lr 1.00e-04 | 27.1k tok/s
+[    403s] step 160/458 | loss 0.3902 | ce 3.0771 | kl 0.2910 | router loss 0.992 acc 0.896 | lr 1.00e-04 | 27.1k tok/s
+[    452s] step 180/458 | loss 0.3703 | ce 3.0771 | kl 0.2817 | router loss 0.887 acc 0.915 | lr 1.00e-04 | 27.0k tok/s
+[    501s] step 200/458 | loss 0.3505 | ce 3.0527 | kl 0.2712 | router loss 0.793 acc 0.923 | lr 1.00e-04 | 27.0k tok/s
+[    550s] step 220/458 | loss 0.3441 | ce 3.0345 | kl 0.2743 | router loss 0.697 acc 0.942 | lr 1.00e-04 | 27.0k tok/s
+[    599s] step 240/458 | loss 0.3254 | ce 3.0437 | kl 0.2621 | router loss 0.633 acc 0.940 | lr 1.00e-04 | 26.9k tok/s
+[    648s] step 260/458 | loss 0.3096 | ce 3.0481 | kl 0.2548 | router loss 0.548 acc 0.956 | lr 1.00e-04 | 26.9k tok/s
+[    697s] step 280/458 | loss 0.2943 | ce 3.0329 | kl 0.2457 | router loss 0.487 acc 0.955 | lr 1.00e-04 | 26.9k tok/s
+[    746s] step 300/458 | loss 0.2923 | ce 3.0559 | kl 0.2485 | router loss 0.437 acc 0.959 | lr 1.00e-04 | 26.9k tok/s
+[    794s] step 320/458 | loss 0.2802 | ce 3.0427 | kl 0.2401 | router loss 0.402 acc 0.957 | lr 1.00e-04 | 26.9k tok/s
+[    843s] step 340/458 | loss 0.2761 | ce 3.0251 | kl 0.2431 | router loss 0.330 acc 0.972 | lr 1.00e-04 | 26.9k tok/s
+[    892s] step 360/458 | loss 0.2655 | ce 3.0272 | kl 0.2347 | router loss 0.308 acc 0.966 | lr 1.00e-04 | 26.9k tok/s
+[    941s] step 380/458 | loss 0.2592 | ce 2.9918 | kl 0.2303 | router loss 0.288 acc 0.962 | lr 8.59e-05 | 26.9k tok/s
+[    989s] step 400/458 | loss 0.2502 | ce 3.0498 | kl 0.2242 | router loss 0.260 acc 0.965 | lr 6.41e-05 | 26.9k tok/s
+[   1038s] step 420/458 | loss 0.2361 | ce 3.0058 | kl 0.2132 | router loss 0.229 acc 0.971 | lr 4.24e-05 | 26.9k tok/s
+[   1087s] step 440/458 | loss 0.2340 | ce 2.9993 | kl 0.2111 | router loss 0.229 acc 0.967 | lr 2.07e-05 | 26.9k tok/s
+[   1130s] step 458/458 | loss 0.2295 | ce 2.9996 | kl 0.2075 | router loss 0.220 acc 0.965 | lr 1.09e-06 | 26.9k tok/s
+[   1130s] training done: 30.0M tokens, 18.8 min from start (26.9k tok/s in the loop, compilation included)
+W1205 01:54:57.266000 3982 torch/_dynamo/convert_frame.py:1676] [1/8] torch._dynamo hit config.recompile_limit (8)
+W1205 01:54:57.266000 3982 torch/_dynamo/convert_frame.py:1676] [1/8]    function: 'forward' (/home/ubuntu/btm/code/students.py:85)
+W1205 01:54:57.266000 3982 torch/_dynamo/convert_frame.py:1676] [1/8]    last reason: 1/7: 2 <= x.size()[0] <= 2147483647  # return F.layer_norm(  # nn/modules/normalization.py:229 in forward (user code shown is first use of this value--the guard itself is not due user code but due to 0/1 specialization in the framework; to avoid specialization try torch._dynamo.decorators.mark_unbacked(tensor, dim)) and (_functorch/_aot_autograd/aot_autograd_result.py:567 in wrap_post_compile)
+W1205 01:54:57.266000 3982 torch/_dynamo/convert_frame.py:1676] [1/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1205 01:54:57.266000 3982 torch/_dynamo/convert_frame.py:1676] [1/8] To diagnose recompilation issues, see https://pytorch.org/docs/main/compile/programming_model.recompilation.html
+[   1176s] dev routing accuracy (share of tokens sent to their domain's expert, by layer): [0.958, 0.957, 0.957, 0.958, 0.958, 0.959, 0.957, 0.958, 0.956, 0.956]
+[   1176s] C2-dense2                    math 2.8934 | code 2.9417 | medicine 2.7281 | history 3.3731 | mean 2.9840  [45s]
+[   1177s] saved /home/ubuntu/btm/runs/C2-dense2/model.pt, students.py and model_def.py

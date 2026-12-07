@@ -1,0 +1,158 @@
+[      0s] settings: {'name': 'B4-180M', 'also_record': [], 'init': 'generalist', 'alpha': 0.5, 'tau': 1.0, 'tokens': 180000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 200, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      2s] student: generalist
+[      6s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[      8s] 2747 steps x 65,536 tokens = 180.0M tokens; decay from step 2198
+[     52s] step 20/2747 | loss 1.8142 | ce 3.1753 | kl 0.4531 | lr 3.00e-04 | 29.6k tok/s
+[     90s] step 40/2747 | loss 1.8502 | ce 3.2245 | kl 0.4758 | lr 3.00e-04 | 31.9k tok/s
+[    128s] step 60/2747 | loss 1.8342 | ce 3.1981 | kl 0.4702 | lr 3.00e-04 | 32.7k tok/s
+[    166s] step 80/2747 | loss 1.8433 | ce 3.2222 | kl 0.4644 | lr 3.00e-04 | 33.2k tok/s
+[    204s] step 100/2747 | loss 1.8384 | ce 3.2232 | kl 0.4535 | lr 3.00e-04 | 33.4k tok/s
+[    242s] step 120/2747 | loss 1.8263 | ce 3.1959 | kl 0.4568 | lr 3.00e-04 | 33.6k tok/s
+[    280s] step 140/2747 | loss 1.8164 | ce 3.1845 | kl 0.4483 | lr 3.00e-04 | 33.7k tok/s
+[    318s] step 160/2747 | loss 1.8250 | ce 3.2011 | kl 0.4489 | lr 3.00e-04 | 33.8k tok/s
+[    356s] step 180/2747 | loss 1.8229 | ce 3.2011 | kl 0.4446 | lr 3.00e-04 | 33.9k tok/s
+[    394s] step 200/2747 | loss 1.8078 | ce 3.1794 | kl 0.4363 | lr 3.00e-04 | 34.0k tok/s
+[    395s] quick dev math 3.1999 | code 3.1323 | medicine 2.8433 | history 3.6494 | mean 3.2062
+[    433s] step 220/2747 | loss 1.8064 | ce 3.1656 | kl 0.4472 | lr 3.00e-04 | 33.9k tok/s
+[    471s] step 240/2747 | loss 1.8070 | ce 3.1779 | kl 0.4362 | lr 3.00e-04 | 34.0k tok/s
+[    509s] step 260/2747 | loss 1.8127 | ce 3.1882 | kl 0.4373 | lr 3.00e-04 | 34.0k tok/s
+[    547s] step 280/2747 | loss 1.7937 | ce 3.1647 | kl 0.4228 | lr 3.00e-04 | 34.1k tok/s
+[    585s] step 300/2747 | loss 1.8131 | ce 3.1933 | kl 0.4329 | lr 3.00e-04 | 34.1k tok/s
+[    623s] step 320/2747 | loss 1.8024 | ce 3.1809 | kl 0.4239 | lr 3.00e-04 | 34.1k tok/s
+[    661s] step 340/2747 | loss 1.8043 | ce 3.1735 | kl 0.4351 | lr 3.00e-04 | 34.1k tok/s
+[    699s] step 360/2747 | loss 1.7960 | ce 3.1688 | kl 0.4232 | lr 3.00e-04 | 34.2k tok/s
+[    737s] step 380/2747 | loss 1.7789 | ce 3.1367 | kl 0.4211 | lr 3.00e-04 | 34.2k tok/s
+[    775s] step 400/2747 | loss 1.8066 | ce 3.1971 | kl 0.4161 | lr 3.00e-04 | 34.2k tok/s
+[    776s] quick dev math 3.1652 | code 3.1071 | medicine 2.8477 | history 3.6291 | mean 3.1873
+[    814s] step 420/2747 | loss 1.7812 | ce 3.1533 | kl 0.4090 | lr 3.00e-04 | 34.2k tok/s
+[    852s] step 440/2747 | loss 1.7865 | ce 3.1566 | kl 0.4164 | lr 3.00e-04 | 34.2k tok/s
+[    890s] step 460/2747 | loss 1.7895 | ce 3.1653 | kl 0.4136 | lr 3.00e-04 | 34.2k tok/s
+[    927s] step 480/2747 | loss 1.7832 | ce 3.1518 | kl 0.4145 | lr 3.00e-04 | 34.2k tok/s
+[    965s] step 500/2747 | loss 1.7888 | ce 3.1643 | kl 0.4133 | lr 3.00e-04 | 34.2k tok/s
+[   1003s] step 520/2747 | loss 1.7834 | ce 3.1563 | kl 0.4105 | lr 3.00e-04 | 34.2k tok/s
+[   1041s] step 540/2747 | loss 1.7779 | ce 3.1425 | kl 0.4134 | lr 3.00e-04 | 34.3k tok/s
+[   1079s] step 560/2747 | loss 1.7922 | ce 3.1737 | kl 0.4108 | lr 3.00e-04 | 34.3k tok/s
+[   1117s] step 580/2747 | loss 1.7877 | ce 3.1681 | kl 0.4072 | lr 3.00e-04 | 34.3k tok/s
+[   1155s] step 600/2747 | loss 1.7780 | ce 3.1516 | kl 0.4044 | lr 3.00e-04 | 34.3k tok/s
+[   1156s] quick dev math 3.1553 | code 3.0853 | medicine 2.8495 | history 3.6232 | mean 3.1783
+[   1194s] step 620/2747 | loss 1.7741 | ce 3.1439 | kl 0.4043 | lr 3.00e-04 | 34.3k tok/s
+[   1232s] step 640/2747 | loss 1.7581 | ce 3.1107 | kl 0.4055 | lr 3.00e-04 | 34.3k tok/s
+[   1270s] step 660/2747 | loss 1.7704 | ce 3.1389 | kl 0.4018 | lr 3.00e-04 | 34.3k tok/s
+[   1308s] step 680/2747 | loss 1.7818 | ce 3.1567 | kl 0.4069 | lr 3.00e-04 | 34.3k tok/s
+[   1346s] step 700/2747 | loss 1.7677 | ce 3.1351 | kl 0.4002 | lr 3.00e-04 | 34.3k tok/s
+[   1384s] step 720/2747 | loss 1.7764 | ce 3.1561 | kl 0.3967 | lr 3.00e-04 | 34.3k tok/s
+[   1422s] step 740/2747 | loss 1.7794 | ce 3.1528 | kl 0.4059 | lr 3.00e-04 | 34.3k tok/s
+[   1460s] step 760/2747 | loss 1.7733 | ce 3.1483 | kl 0.3984 | lr 3.00e-04 | 34.3k tok/s
+[   1498s] step 780/2747 | loss 1.7751 | ce 3.1507 | kl 0.3994 | lr 3.00e-04 | 34.3k tok/s
+[   1536s] step 800/2747 | loss 1.7630 | ce 3.1310 | kl 0.3950 | lr 3.00e-04 | 34.3k tok/s
+[   1537s] quick dev math 3.1433 | code 3.0755 | medicine 2.8504 | history 3.6171 | mean 3.1716
+[   1575s] step 820/2747 | loss 1.7466 | ce 3.0970 | kl 0.3962 | lr 3.00e-04 | 34.3k tok/s
+[   1613s] step 840/2747 | loss 1.7698 | ce 3.1425 | kl 0.3971 | lr 3.00e-04 | 34.3k tok/s
+[   1651s] step 860/2747 | loss 1.7695 | ce 3.1448 | kl 0.3943 | lr 3.00e-04 | 34.3k tok/s
+[   1688s] step 880/2747 | loss 1.7491 | ce 3.1063 | kl 0.3918 | lr 3.00e-04 | 34.3k tok/s
+[   1726s] step 900/2747 | loss 1.7599 | ce 3.1289 | kl 0.3908 | lr 3.00e-04 | 34.3k tok/s
+[   1764s] step 920/2747 | loss 1.7639 | ce 3.1358 | kl 0.3920 | lr 3.00e-04 | 34.3k tok/s
+[   1802s] step 940/2747 | loss 1.7539 | ce 3.1176 | kl 0.3902 | lr 3.00e-04 | 34.3k tok/s
+[   1840s] step 960/2747 | loss 1.7547 | ce 3.1188 | kl 0.3906 | lr 3.00e-04 | 34.3k tok/s
+[   1878s] step 980/2747 | loss 1.7519 | ce 3.1151 | kl 0.3888 | lr 3.00e-04 | 34.3k tok/s
+[   1916s] step 1000/2747 | loss 1.7733 | ce 3.1595 | kl 0.3872 | lr 3.00e-04 | 34.3k tok/s
+[   1917s] quick dev math 3.1351 | code 3.0611 | medicine 2.8468 | history 3.6095 | mean 3.1631
+[   1955s] step 1020/2747 | loss 1.7584 | ce 3.1260 | kl 0.3909 | lr 3.00e-04 | 34.3k tok/s
+[   1993s] step 1040/2747 | loss 1.7514 | ce 3.1163 | kl 0.3866 | lr 3.00e-04 | 34.3k tok/s
+[   2031s] step 1060/2747 | loss 1.7500 | ce 3.1119 | kl 0.3882 | lr 3.00e-04 | 34.3k tok/s
+[   2069s] step 1080/2747 | loss 1.7515 | ce 3.1208 | kl 0.3822 | lr 3.00e-04 | 34.3k tok/s
+[   2107s] step 1100/2747 | loss 1.7607 | ce 3.1340 | kl 0.3874 | lr 3.00e-04 | 34.3k tok/s
+[   2145s] step 1120/2747 | loss 1.7323 | ce 3.0802 | kl 0.3844 | lr 3.00e-04 | 34.3k tok/s
+[   2183s] step 1140/2747 | loss 1.7604 | ce 3.1283 | kl 0.3924 | lr 3.00e-04 | 34.4k tok/s
+[   2221s] step 1160/2747 | loss 1.7598 | ce 3.1355 | kl 0.3841 | lr 3.00e-04 | 34.4k tok/s
+[   2259s] step 1180/2747 | loss 1.7540 | ce 3.1252 | kl 0.3827 | lr 3.00e-04 | 34.4k tok/s
+[   2297s] step 1200/2747 | loss 1.7393 | ce 3.0965 | kl 0.3822 | lr 3.00e-04 | 34.4k tok/s
+[   2298s] quick dev math 3.1294 | code 3.0589 | medicine 2.8496 | history 3.6035 | mean 3.1603
+[   2336s] step 1220/2747 | loss 1.7563 | ce 3.1270 | kl 0.3857 | lr 3.00e-04 | 34.3k tok/s
+[   2374s] step 1240/2747 | loss 1.7600 | ce 3.1315 | kl 0.3886 | lr 3.00e-04 | 34.4k tok/s
+[   2412s] step 1260/2747 | loss 1.7610 | ce 3.1387 | kl 0.3833 | lr 3.00e-04 | 34.4k tok/s
+[   2450s] step 1280/2747 | loss 1.7536 | ce 3.1200 | kl 0.3873 | lr 3.00e-04 | 34.4k tok/s
+[   2487s] step 1300/2747 | loss 1.7424 | ce 3.1043 | kl 0.3805 | lr 3.00e-04 | 34.4k tok/s
+[   2525s] step 1320/2747 | loss 1.7549 | ce 3.1273 | kl 0.3826 | lr 3.00e-04 | 34.4k tok/s
+[   2563s] step 1340/2747 | loss 1.7488 | ce 3.1214 | kl 0.3762 | lr 3.00e-04 | 34.4k tok/s
+[   2601s] step 1360/2747 | loss 1.7352 | ce 3.0960 | kl 0.3744 | lr 3.00e-04 | 34.4k tok/s
+[   2639s] step 1380/2747 | loss 1.7646 | ce 3.1508 | kl 0.3784 | lr 3.00e-04 | 34.4k tok/s
+[   2677s] step 1400/2747 | loss 1.7366 | ce 3.0951 | kl 0.3780 | lr 3.00e-04 | 34.4k tok/s
+[   2678s] quick dev math 3.1212 | code 3.0479 | medicine 2.8499 | history 3.5921 | mean 3.1528
+[   2716s] step 1420/2747 | loss 1.7400 | ce 3.1003 | kl 0.3797 | lr 3.00e-04 | 34.4k tok/s
+[   2754s] step 1440/2747 | loss 1.7512 | ce 3.1211 | kl 0.3812 | lr 3.00e-04 | 34.4k tok/s
+[   2792s] step 1460/2747 | loss 1.7347 | ce 3.0924 | kl 0.3770 | lr 3.00e-04 | 34.4k tok/s
+[   2830s] step 1480/2747 | loss 1.7421 | ce 3.1109 | kl 0.3732 | lr 3.00e-04 | 34.4k tok/s
+[   2868s] step 1500/2747 | loss 1.7390 | ce 3.0981 | kl 0.3798 | lr 3.00e-04 | 34.4k tok/s
+[   2906s] step 1520/2747 | loss 1.7336 | ce 3.0919 | kl 0.3753 | lr 3.00e-04 | 34.4k tok/s
+[   2944s] step 1540/2747 | loss 1.7534 | ce 3.1286 | kl 0.3781 | lr 3.00e-04 | 34.4k tok/s
+[   2982s] step 1560/2747 | loss 1.7592 | ce 3.1372 | kl 0.3812 | lr 3.00e-04 | 34.4k tok/s
+[   3020s] step 1580/2747 | loss 1.7464 | ce 3.1194 | kl 0.3734 | lr 3.00e-04 | 34.4k tok/s
+[   3058s] step 1600/2747 | loss 1.7196 | ce 3.0704 | kl 0.3688 | lr 3.00e-04 | 34.4k tok/s
+[   3059s] quick dev math 3.1122 | code 3.0421 | medicine 2.8476 | history 3.5948 | mean 3.1492
+[   3097s] step 1620/2747 | loss 1.7441 | ce 3.1122 | kl 0.3761 | lr 3.00e-04 | 34.4k tok/s
+[   3135s] step 1640/2747 | loss 1.7310 | ce 3.0880 | kl 0.3741 | lr 3.00e-04 | 34.4k tok/s
+[   3173s] step 1660/2747 | loss 1.7437 | ce 3.1140 | kl 0.3734 | lr 3.00e-04 | 34.4k tok/s
+[   3211s] step 1680/2747 | loss 1.7422 | ce 3.1171 | kl 0.3673 | lr 3.00e-04 | 34.4k tok/s
+[   3248s] step 1700/2747 | loss 1.7536 | ce 3.1334 | kl 0.3737 | lr 3.00e-04 | 34.4k tok/s
+[   3286s] step 1720/2747 | loss 1.7363 | ce 3.0994 | kl 0.3733 | lr 3.00e-04 | 34.4k tok/s
+[   3324s] step 1740/2747 | loss 1.7467 | ce 3.1241 | kl 0.3692 | lr 3.00e-04 | 34.4k tok/s
+[   3362s] step 1760/2747 | loss 1.7519 | ce 3.1322 | kl 0.3716 | lr 3.00e-04 | 34.4k tok/s
+[   3400s] step 1780/2747 | loss 1.7343 | ce 3.0981 | kl 0.3705 | lr 3.00e-04 | 34.4k tok/s
+[   3438s] step 1800/2747 | loss 1.7263 | ce 3.0840 | kl 0.3687 | lr 3.00e-04 | 34.4k tok/s
+[   3439s] quick dev math 3.1109 | code 3.0436 | medicine 2.8445 | history 3.5836 | mean 3.1457
+[   3477s] step 1820/2747 | loss 1.7305 | ce 3.0887 | kl 0.3724 | lr 3.00e-04 | 34.4k tok/s
+[   3515s] step 1840/2747 | loss 1.7187 | ce 3.0651 | kl 0.3723 | lr 3.00e-04 | 34.4k tok/s
+[   3553s] step 1860/2747 | loss 1.7300 | ce 3.0897 | kl 0.3704 | lr 3.00e-04 | 34.4k tok/s
+[   3591s] step 1880/2747 | loss 1.7122 | ce 3.0560 | kl 0.3684 | lr 3.00e-04 | 34.4k tok/s
+[   3629s] step 1900/2747 | loss 1.7350 | ce 3.1034 | kl 0.3666 | lr 3.00e-04 | 34.4k tok/s
+[   3667s] step 1920/2747 | loss 1.7307 | ce 3.0957 | kl 0.3657 | lr 3.00e-04 | 34.4k tok/s
+[   3705s] step 1940/2747 | loss 1.7295 | ce 3.0894 | kl 0.3695 | lr 3.00e-04 | 34.4k tok/s
+[   3743s] step 1960/2747 | loss 1.7286 | ce 3.0892 | kl 0.3680 | lr 3.00e-04 | 34.4k tok/s
+[   3781s] step 1980/2747 | loss 1.7329 | ce 3.0989 | kl 0.3670 | lr 3.00e-04 | 34.4k tok/s
+[   3819s] step 2000/2747 | loss 1.7397 | ce 3.1095 | kl 0.3699 | lr 3.00e-04 | 34.4k tok/s
+[   3820s] quick dev math 3.1048 | code 3.0379 | medicine 2.8509 | history 3.5875 | mean 3.1453
+[   3858s] step 2020/2747 | loss 1.7367 | ce 3.1082 | kl 0.3652 | lr 3.00e-04 | 34.4k tok/s
+[   3896s] step 2040/2747 | loss 1.7223 | ce 3.0787 | kl 0.3658 | lr 3.00e-04 | 34.4k tok/s
+[   3934s] step 2060/2747 | loss 1.7333 | ce 3.0998 | kl 0.3669 | lr 3.00e-04 | 34.4k tok/s
+[   3972s] step 2080/2747 | loss 1.7223 | ce 3.0821 | kl 0.3625 | lr 3.00e-04 | 34.4k tok/s
+[   4010s] step 2100/2747 | loss 1.7353 | ce 3.1035 | kl 0.3670 | lr 3.00e-04 | 34.4k tok/s
+[   4047s] step 2120/2747 | loss 1.7329 | ce 3.1020 | kl 0.3638 | lr 3.00e-04 | 34.4k tok/s
+[   4085s] step 2140/2747 | loss 1.7309 | ce 3.1000 | kl 0.3619 | lr 3.00e-04 | 34.4k tok/s
+[   4123s] step 2160/2747 | loss 1.7260 | ce 3.0885 | kl 0.3635 | lr 3.00e-04 | 34.4k tok/s
+[   4161s] step 2180/2747 | loss 1.7398 | ce 3.1123 | kl 0.3673 | lr 3.00e-04 | 34.4k tok/s
+[   4199s] step 2200/2747 | loss 1.7427 | ce 3.1141 | kl 0.3713 | lr 2.99e-04 | 34.4k tok/s
+[   4200s] quick dev math 3.1046 | code 3.0371 | medicine 2.8594 | history 3.5830 | mean 3.1460
+[   4238s] step 2220/2747 | loss 1.7354 | ce 3.1072 | kl 0.3635 | lr 2.89e-04 | 34.4k tok/s
+[   4276s] step 2240/2747 | loss 1.7070 | ce 3.0571 | kl 0.3568 | lr 2.78e-04 | 34.4k tok/s
+[   4314s] step 2260/2747 | loss 1.7293 | ce 3.0990 | kl 0.3596 | lr 2.67e-04 | 34.4k tok/s
+[   4352s] step 2280/2747 | loss 1.7242 | ce 3.0923 | kl 0.3561 | lr 2.56e-04 | 34.4k tok/s
+[   4390s] step 2300/2747 | loss 1.7252 | ce 3.0973 | kl 0.3531 | lr 2.45e-04 | 34.4k tok/s
+[   4428s] step 2320/2747 | loss 1.7121 | ce 3.0717 | kl 0.3525 | lr 2.34e-04 | 34.4k tok/s
+[   4466s] step 2340/2747 | loss 1.7062 | ce 3.0685 | kl 0.3439 | lr 2.23e-04 | 34.4k tok/s
+[   4504s] step 2360/2747 | loss 1.6965 | ce 3.0486 | kl 0.3445 | lr 2.12e-04 | 34.4k tok/s
+[   4542s] step 2380/2747 | loss 1.7062 | ce 3.0692 | kl 0.3432 | lr 2.01e-04 | 34.4k tok/s
+[   4580s] step 2400/2747 | loss 1.7020 | ce 3.0700 | kl 0.3339 | lr 1.90e-04 | 34.4k tok/s
+[   4581s] quick dev math 3.0723 | code 3.0043 | medicine 2.8272 | history 3.5529 | mean 3.1142
+[   4619s] step 2420/2747 | loss 1.6926 | ce 3.0498 | kl 0.3354 | lr 1.79e-04 | 34.4k tok/s
+[   4657s] step 2440/2747 | loss 1.6950 | ce 3.0565 | kl 0.3335 | lr 1.68e-04 | 34.4k tok/s
+[   4695s] step 2460/2747 | loss 1.6775 | ce 3.0327 | kl 0.3222 | lr 1.57e-04 | 34.4k tok/s
+[   4733s] step 2480/2747 | loss 1.6835 | ce 3.0439 | kl 0.3232 | lr 1.46e-04 | 34.4k tok/s
+[   4771s] step 2500/2747 | loss 1.6825 | ce 3.0436 | kl 0.3214 | lr 1.36e-04 | 34.4k tok/s
+[   4809s] step 2520/2747 | loss 1.6881 | ce 3.0580 | kl 0.3182 | lr 1.25e-04 | 34.4k tok/s
+[   4846s] step 2540/2747 | loss 1.6683 | ce 3.0250 | kl 0.3116 | lr 1.14e-04 | 34.4k tok/s
+[   4884s] step 2560/2747 | loss 1.6678 | ce 3.0268 | kl 0.3089 | lr 1.03e-04 | 34.4k tok/s
+[   4922s] step 2580/2747 | loss 1.6698 | ce 3.0269 | kl 0.3127 | lr 9.18e-05 | 34.4k tok/s
+[   4960s] step 2600/2747 | loss 1.6550 | ce 3.0078 | kl 0.3022 | lr 8.09e-05 | 34.4k tok/s
+[   4961s] quick dev math 3.0334 | code 2.9665 | medicine 2.7867 | history 3.5152 | mean 3.0754
+[   4999s] step 2620/2747 | loss 1.6528 | ce 3.0024 | kl 0.3032 | lr 6.99e-05 | 34.4k tok/s
+[   5037s] step 2640/2747 | loss 1.6526 | ce 3.0071 | kl 0.2980 | lr 5.90e-05 | 34.4k tok/s
+[   5075s] step 2660/2747 | loss 1.6470 | ce 2.9989 | kl 0.2951 | lr 4.81e-05 | 34.4k tok/s
+[   5113s] step 2680/2747 | loss 1.6582 | ce 3.0211 | kl 0.2953 | lr 3.72e-05 | 34.4k tok/s
+[   5151s] step 2700/2747 | loss 1.6524 | ce 3.0125 | kl 0.2923 | lr 2.62e-05 | 34.4k tok/s
+[   5189s] step 2720/2747 | loss 1.6409 | ce 2.9927 | kl 0.2891 | lr 1.53e-05 | 34.4k tok/s
+[   5227s] step 2740/2747 | loss 1.6379 | ce 2.9895 | kl 0.2863 | lr 4.37e-06 | 34.4k tok/s
+[   5240s] step 2747/2747 | loss 1.6389 | ce 2.9915 | kl 0.2864 | lr 5.46e-07 | 34.4k tok/s
+[   5240s] training done: 180.0M tokens, 87.3 min from start (34.4k tok/s in the loop, compilation included)
+[   5278s] B4-180M                      math 2.9429 | code 2.9744 | medicine 2.8013 | history 3.4290 | mean 3.0369  [37s]
+[   5278s] saved /home/ubuntu/btm/runs/B4-180M/model.bin and model_def.py

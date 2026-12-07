@@ -1,0 +1,8 @@
+submission  2026-12-04 23:24 UTC | runs/smoke-moe | NVIDIA A10G | torch 2.10.0+cu128
+parameters  295,344,432 (limit 300,000,000)
+active      about 123.6M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 3.4242 | code 3.4632 | medicine 2.9591 | history 3.7893 | mean 3.4089
+valid
+RESULT {"data": "dev", "losses": {"math": 3.4241908099502325, "code": 3.4631960690021515, "medicine": 2.959080273285508, "history": 3.789252819493413}, "mean": 3.4089299929328263, "parameters": 295344432, "active_parameters": 123568896, "causal": true, "valid": true}
+wrote runs/smoke-moe/submission.log

@@ -1,0 +1,5 @@
+# Round 1, lane A (the account allows only 2 GPU instances): waits for r1_merge on the same instance, then
+# runs these queues one after another. Each keeps its own results/<queue>/.
+while tmux has-session -t =r1_merge 2>/dev/null; do sleep 60; done
+bash infra/run_queue.sh infra/queues/r1_distill2.txt
+bash infra/run_queue.sh infra/queues/r1_budget90.txt

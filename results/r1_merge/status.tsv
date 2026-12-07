@@ -1,0 +1,5 @@
+1	0	407	cat models/*.bin pool/*.bin > /dev/null
+2	0	1188	python3 experiments/merge_sweep.py
+3	0	772	python3 experiments/train.py --name A4-merge-ce-30M --init merge:results/r1_merge/best_merge.json --tokens 30e6
+4	0	1897	python3 experiments/train.py --name A4-merge-ce-90M --init merge:results/r1_merge/best_merge.json --tokens 90e6
+5	0	945	python3 experiments/train.py --name B3-init-merge --init merge:results/r1_merge/best_merge.json --alpha 0.5 --tau 1 --tokens 30e6

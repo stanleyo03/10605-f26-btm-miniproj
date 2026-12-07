@@ -1,0 +1,8 @@
+submission  2026-12-04 23:58 UTC | runs/B5-deep15 | NVIDIA A10G | torch 2.10.0+cu128
+parameters  146,489,856 (limit 300,000,000)
+active      about 144.8M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 3.0350 | code 3.0631 | medicine 2.7874 | history 3.4680 | mean 3.0884
+valid
+RESULT {"data": "dev", "losses": {"math": 3.0350066535174847, "code": 3.0630814526230097, "medicine": 2.7874380089342594, "history": 3.4679635483771563}, "mean": 3.0883724158629775, "parameters": 146489856, "active_parameters": 144765696, "causal": true, "valid": true}
+wrote runs/B5-deep15/submission.log

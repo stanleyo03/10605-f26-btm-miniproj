@@ -1,0 +1,8 @@
+submission  2026-12-04 23:45 UTC | runs/C1-moe-kl | NVIDIA A10G | torch 2.10.0+cu128
+parameters  295,344,432 (limit 300,000,000)
+active      about 123.6M parameters per token (matrix-multiply FLOPs / 2; limit 150M)
+causal      yes
+dev         math 2.8987 | code 2.9463 | medicine 2.7352 | history 3.3819 | mean 2.9905
+valid
+RESULT {"data": "dev", "losses": {"math": 2.8986927792429924, "code": 2.946272311732173, "medicine": 2.735170865431428, "history": 3.381921509280801}, "mean": 2.9905143664218485, "parameters": 295344432, "active_parameters": 123568896, "causal": true, "valid": true}
+wrote runs/C1-moe-kl/submission.log

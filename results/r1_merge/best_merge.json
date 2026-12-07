@@ -1,0 +1,14 @@
+{
+ "name": "A2-interp-w0.1",
+ "spec": {
+  "method": "linear",
+  "coeffs": {
+   "generalist": 0.9,
+   "expert_math": 0.025,
+   "expert_code": 0.025,
+   "expert_medicine": 0.025,
+   "expert_history": 0.025
+  }
+ },
+ "mean": 3.158919716719538
+}

@@ -1,0 +1,2 @@
+1	0	0	cat models/*.bin pool/*.bin > /dev/null
+2	0	2668	python3 experiments/train.py --name B4-90M --init generalist --alpha 0.5 --tau 1 --tokens 90e6 --eval-every 200

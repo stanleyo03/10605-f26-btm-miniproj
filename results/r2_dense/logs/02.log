@@ -1,0 +1,13 @@
+[      0s] settings: {'name': 'smoke-deep', 'also_record': [], 'init': 'generalist', 'student': 'deep', 'extra_layers': 3, 'router_weight': 0.1, 'router_warmup': 50, 'alpha': 1.0, 'tau': 1.0, 'tokens': 1000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0003, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 4, 'eval_every': 0, 'max_windows': 4, 'no_compile': False, 'no_save': False, 'out': None}
+[      6s] student: generalist
+[      7s] deep student: 15 layers, new ones after layers [3, 7, 11]
+[      7s] student parameters: 146,489,856
+[     12s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[     38s] 16 steps x 65,536 tokens = 1.0M tokens; decay from step 13
+[    187s] step 4/16 | loss 0.4440 | ce 3.1258 | kl 0.4440 | lr 6.00e-05 | 1.8k tok/s
+[    196s] step 8/16 | loss 0.4582 | ce 3.2166 | kl 0.4582 | lr 1.20e-04 | 3.3k tok/s
+[    204s] step 12/16 | loss 0.4605 | ce 3.1483 | kl 0.4605 | lr 1.80e-04 | 4.7k tok/s
+[    213s] step 16/16 | loss 0.4459 | ce 3.1860 | kl 0.4459 | lr 2.40e-04 | 6.0k tok/s
+[    213s] training done: 1.0M tokens, 3.6 min from start (6.0k tok/s in the loop, compilation included)
+[    218s] smoke-deep                   math 3.1370 | code 3.1182 | medicine 2.7866 | history 3.6444 | mean 3.1715 (subset)  [4s]
+[    218s] saved /home/ubuntu/btm/runs/smoke-deep/model.bin and model_def.py

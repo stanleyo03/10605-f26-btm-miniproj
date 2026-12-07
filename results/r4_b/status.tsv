@@ -1,0 +1,3 @@
+1	0	365	cat models/*.bin pool/*.bin > /dev/null
+2	0	6258	python3 experiments/train.py --name R4-b-prefix --student moe --init generalist --alpha 1.0 --tau 1 --tokens 150e6 --lr 2e-4 --dense-layers 2 --router-input prefix
+3	0	61	python3 code/create_submission.py runs/R4-b-prefix

@@ -1,0 +1,7 @@
+# Round 1: B2 at tau = 2 and 4.
+cat models/*.bin pool/*.bin > /dev/null
+python3 experiments/train.py --name B2-a0.50-t2 --init generalist --alpha 0.5 --tau 2 --tokens 30e6
+python3 experiments/train.py --name B2-a1.00-t2 --init generalist --alpha 1.0 --tau 2 --tokens 30e6
+python3 experiments/train.py --name B2-a0.50-t4 --init generalist --alpha 0.5 --tau 4 --tokens 30e6
+python3 experiments/train.py --name B2-a1.00-t4 --init generalist --alpha 1.0 --tau 4 --tokens 30e6
+python3 experiments/train.py --name B2-a0.50-t1-lr1e-4 --init generalist --alpha 0.5 --tau 1 --tokens 30e6 --lr 1e-4

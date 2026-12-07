@@ -1,0 +1,6 @@
+# Round 0, one instance: GPU check, the baselines, and a check that fast_eval.py matches create_submission.py.
+nvidia-smi
+python3 code/fast_eval.py --baselines
+python3 solutions/average_experts.py --out runs/average
+python3 code/create_submission.py runs/average
+python3 code/fast_eval.py --solution runs/average --name A1-average-4-experts --train-hours 0

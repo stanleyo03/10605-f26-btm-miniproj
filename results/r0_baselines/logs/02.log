@@ -1,0 +1,7 @@
+seed                         math 3.4490 | code 3.4950 | medicine 3.0843 | history 3.8456 | mean 3.4684  [58s]
+generalist                   math 3.1415 | code 3.1689 | medicine 2.7868 | history 3.5248 | mean 3.1555  [37s]
+expert_math                  math 2.6749 | code 3.2659 | medicine 3.4463 | history 3.9367 | mean 3.3309  [37s]
+expert_code                  math 3.2404 | code 2.7095 | medicine 3.8763 | history 4.2801 | mean 3.5266  [37s]
+expert_medicine              math 3.5738 | code 3.8332 | medicine 2.5865 | history 3.8723 | mean 3.4664  [37s]
+expert_history               math 3.5144 | code 3.7599 | medicine 3.3369 | history 3.1448 | mean 3.4390  [37s]
+oracle                       math 2.6749 | code 2.7095 | medicine 2.5865 | history 3.1448 | mean 2.7789  [0s]

@@ -1,0 +1,33 @@
+[      0s] settings: {'name': 'C2-prefix', 'also_record': [], 'init': 'generalist', 'student': 'moe', 'extra_layers': 3, 'router_weight': 0.1, 'router_warmup': 50, 'router_input': 'prefix', 'dense_layers': 0, 'alpha': 1.0, 'tau': 1.0, 'tokens': 30000000.0, 'batch_size': 32, 'micro_batch': 4, 'lr': 0.0001, 'warmup': 20, 'decay_frac': 0.2, 'weight_decay': 0.3816, 'seed': 0, 'log_every': 20, 'eval_every': 0, 'max_windows': None, 'no_compile': False, 'no_save': False, 'out': None}
+[      2s] student: generalist
+[      9s] MoE student: trunk generalist, experts math, code, medicine, history, router input prefix, dense layers 0
+[      9s] student parameters: 295,344,432
+[     13s] teachers: expert_math, expert_code, expert_medicine, expert_history
+[     15s] 458 steps x 65,536 tokens = 30.0M tokens; decay from step 366
+[     70s] step 20/458 | loss 0.6685 | ce 3.3091 | kl 0.5300 | router loss 1.385 acc 0.328 | lr 1.00e-04 | 23.8k tok/s
+[    119s] step 40/458 | loss 0.4909 | ce 3.1559 | kl 0.3532 | router loss 1.376 acc 0.362 | lr 1.00e-04 | 25.2k tok/s
+[    169s] step 60/458 | loss 0.5411 | ce 3.1810 | kl 0.4056 | router loss 1.354 acc 0.511 | lr 1.00e-04 | 25.4k tok/s
+[    222s] step 80/458 | loss 0.5222 | ce 3.1896 | kl 0.3898 | router loss 1.324 acc 0.680 | lr 1.00e-04 | 25.3k tok/s
+[    275s] step 100/458 | loss 0.4539 | ce 3.1407 | kl 0.3267 | router loss 1.273 acc 0.779 | lr 1.00e-04 | 25.2k tok/s
+[    328s] step 120/458 | loss 0.4442 | ce 3.1042 | kl 0.3232 | router loss 1.210 acc 0.805 | lr 1.00e-04 | 25.1k tok/s
+[    381s] step 140/458 | loss 0.4141 | ce 3.0814 | kl 0.3026 | router loss 1.115 acc 0.831 | lr 1.00e-04 | 25.1k tok/s
+[    434s] step 160/458 | loss 0.3973 | ce 3.0893 | kl 0.2953 | router loss 1.020 acc 0.831 | lr 1.00e-04 | 25.0k tok/s
+[    486s] step 180/458 | loss 0.3847 | ce 3.0953 | kl 0.2920 | router loss 0.926 acc 0.828 | lr 1.00e-04 | 25.0k tok/s
+[    539s] step 200/458 | loss 0.3631 | ce 3.0674 | kl 0.2792 | router loss 0.838 acc 0.840 | lr 1.00e-04 | 25.0k tok/s
+[    592s] step 220/458 | loss 0.3597 | ce 3.0488 | kl 0.2843 | router loss 0.754 acc 0.843 | lr 1.00e-04 | 25.0k tok/s
+[    645s] step 240/458 | loss 0.3420 | ce 3.0571 | kl 0.2712 | router loss 0.708 acc 0.844 | lr 1.00e-04 | 25.0k tok/s
+[    698s] step 260/458 | loss 0.3290 | ce 3.0608 | kl 0.2641 | router loss 0.650 acc 0.864 | lr 1.00e-04 | 24.9k tok/s
+[    751s] step 280/458 | loss 0.3104 | ce 3.0429 | kl 0.2512 | router loss 0.592 acc 0.867 | lr 1.00e-04 | 24.9k tok/s
+[    804s] step 300/458 | loss 0.3143 | ce 3.0670 | kl 0.2574 | router loss 0.569 acc 0.864 | lr 1.00e-04 | 24.9k tok/s
+[    857s] step 320/458 | loss 0.2997 | ce 3.0497 | kl 0.2455 | router loss 0.542 acc 0.854 | lr 1.00e-04 | 24.9k tok/s
+[    910s] step 340/458 | loss 0.2984 | ce 3.0340 | kl 0.2502 | router loss 0.482 acc 0.869 | lr 1.00e-04 | 24.9k tok/s
+[    963s] step 360/458 | loss 0.2866 | ce 3.0339 | kl 0.2389 | router loss 0.477 acc 0.870 | lr 1.00e-04 | 24.9k tok/s
+[   1016s] step 380/458 | loss 0.2806 | ce 2.9982 | kl 0.2346 | router loss 0.460 acc 0.866 | lr 8.59e-05 | 24.9k tok/s
+[   1069s] step 400/458 | loss 0.2761 | ce 3.0583 | kl 0.2309 | router loss 0.452 acc 0.869 | lr 6.41e-05 | 24.9k tok/s
+[   1122s] step 420/458 | loss 0.2586 | ce 3.0102 | kl 0.2163 | router loss 0.423 acc 0.879 | lr 4.24e-05 | 24.9k tok/s
+[   1175s] step 440/458 | loss 0.2558 | ce 3.0028 | kl 0.2133 | router loss 0.425 acc 0.880 | lr 2.07e-05 | 24.8k tok/s
+[   1223s] step 458/458 | loss 0.2489 | ce 3.0029 | kl 0.2080 | router loss 0.409 acc 0.890 | lr 1.09e-06 | 24.8k tok/s
+[   1223s] training done: 30.0M tokens, 20.4 min from start (24.8k tok/s in the loop, compilation included)
+[   1274s] dev routing accuracy (share of tokens sent to their domain's expert, by layer): [0.812, 0.25, 0.93, 0.922, 0.92, 0.928, 0.932, 0.939, 0.944, 0.942, 0.943, 0.939]
+[   1274s] C2-prefix                    math 2.8934 | code 2.9467 | medicine 2.7314 | history 3.3752 | mean 2.9867  [49s]
+[   1275s] saved /home/ubuntu/btm/runs/C2-prefix/model.pt, students.py and model_def.py
